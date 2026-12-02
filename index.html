@@ -19,14 +19,7 @@
       "foundingDate": "2016",
       "telephone": "+1-431-996-7341",
       "email": "dksubedi7@gmail.com",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "346 Windflower Rd",
-        "addressLocality": "Winnipeg",
-        "addressRegion": "MB",
-        "postalCode": "R3Y 0X6",
-        "addressCountry": "CA"
-      },
+      "areaServed": "Winnipeg, MB",
       "openingHoursSpecification": [
         { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "08:00", "closes": "20:00" },
         { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "08:00", "closes": "17:30" },
@@ -379,10 +372,10 @@
         margin: 0 0 14px; letter-spacing: -0.01em;
       }
 
-      /* Sticky mobile bar — Book / Call / Directions */
+      /* Sticky mobile bar — Book / Call */
       .mobilebar {
         position: fixed; left: 0; right: 0; bottom: 0; z-index: 60;
-        display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px;
+        display: grid; grid-template-columns: 1fr 1fr; gap: 8px;
         padding: 10px 12px calc(10px + env(safe-area-inset-bottom));
         background: var(--header-bg);
         backdrop-filter: blur(8px); border-top: 1px solid var(--line);
@@ -786,12 +779,8 @@
             <div class="contact-line"><b>Call</b><a class="num" href="tel:+14319967341">431-996-7341</a></div>
             <div class="contact-line"><b>Call</b><a class="num" href="tel:+12042908413">(204) 290-8413</a></div>
             <div class="contact-line"><b>Email</b><a href="mailto:dksubedi7@gmail.com">dksubedi7@gmail.com</a></div>
-            <div class="contact-line" style="border-bottom:none;"><b>Visit</b><span>346 Windflower Rd, Winnipeg, MB R3Y 0X6</span></div>
+            <div class="contact-line" style="border-bottom:none;"><b>Meet</b><span>Call or text for the exact meeting location.</span></div>
             <div class="cta-row" style="margin-top:18px;">
-              <a class="btn btn-quiet btn-small" href="https://www.google.com/maps/dir/?api=1&amp;destination=346+Windflower+Rd,+Winnipeg,+MB+R3Y+0X6" target="_blank" rel="noopener">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
-                Get directions
-              </a>
               <a class="btn btn-primary btn-small book-btn" href="https://cal.com/prasan-rntkt0/windsor-driving-lesson" target="_blank" rel="noopener">Book a lesson</a>
             </div>
           </div>
@@ -810,7 +799,7 @@
     <footer class="site">
       <div class="wrap">
         <p class="foot-mark">Windsor DC Driving School</p>
-        <p>346 Windflower Rd, Winnipeg, MB R3Y 0X6 · Teaching Winnipeg drivers since 2016</p>
+        <p>Winnipeg, MB · Teaching Winnipeg drivers since 2016</p>
         <p>Call: <a class="num" href="tel:+14319967341">431-996-7341</a> · <a href="mailto:dksubedi7@gmail.com">dksubedi7@gmail.com</a> · <a href="#prices">See prices &amp; packages</a></p>
       </div>
     </footer>
@@ -818,7 +807,6 @@
     <div class="mobilebar">
       <a class="btn btn-primary book-btn" href="https://cal.com/prasan-rntkt0/windsor-driving-lesson" target="_blank" rel="noopener">Book</a>
       <a class="btn btn-quiet" href="tel:+14319967341">Call</a>
-      <a class="btn btn-quiet" href="https://www.google.com/maps/dir/?api=1&amp;destination=346+Windflower+Rd,+Winnipeg,+MB+R3Y+0X6" target="_blank" rel="noopener">Directions</a>
     </div>
 
     <script>
