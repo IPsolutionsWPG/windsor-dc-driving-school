@@ -6,7 +6,7 @@
     <meta name="color-scheme" content="light dark" />
     <link rel="icon" href="data:," />
     <title>Windsor DC Driving School — Driving Lessons in Winnipeg</title>
-    <meta name="description" content="Class 5 driving lessons in Winnipeg since 2016. Beginner driver training, road test preparation, refresher lessons and defensive driving. Call for prices." />
+    <meta name="description" content="Class 5 driving lessons in Winnipeg since 2016. Beginner driver training, road test preparation, refresher lessons and defensive driving. Single lessons $80–$120, packages $390–$860, pickup across Winnipeg." />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,500&display=swap" rel="stylesheet" />
@@ -262,6 +262,12 @@
       .lesson-head .call { font-weight: 600; font-size: 0.93rem; color: var(--accent-text); white-space: nowrap; text-decoration: none; }
       .lesson-head .call:hover { text-decoration: underline; }
       .lesson p { margin: 4px 0 0; color: var(--soft); font-size: 0.98rem; max-width: 62ch; }
+      .lesson-head .price { font-weight: 700; font-size: 1.05rem; color: var(--ink); white-space: nowrap; }
+      .price-group { font-size: 0.85rem; font-weight: 700; letter-spacing: 0.06em; color: var(--accent-text); margin: 28px 0 4px; text-transform: uppercase; }
+      .price-group:first-of-type { margin-top: 8px; }
+      .badge-popular { display: inline-block; background: var(--accent); color: var(--accent-ink); font-size: 0.72rem; font-weight: 700; letter-spacing: 0.05em; padding: 3px 8px; border-radius: 999px; vertical-align: 0.18em; margin-left: 8px; white-space: nowrap; }
+      .pickup-note { background: var(--accent-soft); border-radius: var(--radius); padding: 16px 18px; margin-top: 22px; color: var(--ink); font-size: 0.98rem; }
+      .pickup-note b { color: var(--accent-text); }
       .practise { display: grid; gap: 24px; margin-top: 30px; align-items: center; }
       @media (min-width: 700px) { .practise { grid-template-columns: 1fr 1fr; gap: 40px; } }
       .practise figure.photo { margin: 0; }
@@ -406,6 +412,7 @@
         <a class="wordmark" href="#top">Windsor DC Driving School<span>WINNIPEG · SINCE 2016</span></a>
         <nav class="main" aria-label="Main">
           <a href="#lessons">Lessons</a>
+          <a href="#prices">Prices</a>
           <a href="#instructors">Instructors</a>
           <a href="#reviews">Reviews</a>
           <a href="#faq">FAQ</a>
@@ -478,13 +485,13 @@
       <!-- LESSONS -->
       <section id="lessons" class="wrap reveal">
         <h2>Lessons</h2>
-        <p class="lede">Class 5 in-car lessons for all ages, beginner to advanced — every one of them one-on-one. Prices are quoted by phone, for the lesson you actually need.</p>
+        <p class="lede">Class 5 in-car lessons for all ages, beginner to advanced — every one of them one-on-one. Full pricing is listed below in Prices &amp; packages.</p>
         <div class="lessons">
           <div class="lesson">
             <div class="lesson-head">
               <h3>Beginner Driver Training</h3>
               <span class="dots" aria-hidden="true"></span>
-              <a class="call" href="tel:+14319967341">Call for prices</a>
+              <a class="call" href="#prices">See prices</a>
             </div>
             <p>Start from zero. Controls, quiet streets first, then real roads — at your pace, with easy techniques and reference points for every manoeuvre.</p>
           </div>
@@ -492,7 +499,7 @@
             <div class="lesson-head">
               <h3>Road Test Preparation</h3>
               <span class="dots" aria-hidden="true"></span>
-              <a class="call" href="tel:+14319967341">Call for prices</a>
+              <a class="call" href="#prices">See prices</a>
             </div>
             <p>Instruction tailored to the common test requirements and exam routes, for a first test or a retake.</p>
           </div>
@@ -500,7 +507,7 @@
             <div class="lesson-head">
               <h3>Refresher Driving Lessons</h3>
               <span class="dots" aria-hidden="true"></span>
-              <a class="call" href="tel:+14319967341">Call for prices</a>
+              <a class="call" href="#prices">See prices</a>
             </div>
             <p>Licensed but out of practice? Rebuild confidence on familiar routes, then highways and downtown.</p>
           </div>
@@ -508,7 +515,7 @@
             <div class="lesson-head">
               <h3>Defensive Driving Course</h3>
               <span class="dots" aria-hidden="true"></span>
-              <a class="call" href="tel:+14319967341">Call for prices</a>
+              <a class="call" href="#prices">See prices</a>
             </div>
             <p>Stronger habits: reading traffic early, scanning, space and speed — in all kinds of weather.</p>
           </div>
@@ -516,7 +523,7 @@
             <div class="lesson-head">
               <h3>Road test car rental</h3>
               <span class="dots" aria-hidden="true"></span>
-              <a class="call" href="tel:+14319967341">Call for prices</a>
+              <a class="call" href="#prices">See prices</a>
             </div>
             <p>No car for test day? Rent the school's car and take the test in a car you already know.</p>
           </div>
@@ -531,6 +538,94 @@
             <figcaption>Photo: illustrative</figcaption>
           </figure>
         </div>
+      </section>
+
+      <!-- PRICES & PACKAGES -->
+      <section id="prices" class="wrap reveal">
+        <h2>Prices &amp; packages</h2>
+        <p class="lede">All single lessons and packages, as published by the school. Pickup is available across Winnipeg.</p>
+
+        <p class="price-group">Single lessons</p>
+        <div class="lessons">
+          <div class="lesson">
+            <div class="lesson-head">
+              <h3>1.5-Hour Driving Lesson</h3>
+              <span class="dots" aria-hidden="true"></span>
+              <span class="price num">$80</span>
+            </div>
+            <p>90 minutes</p>
+          </div>
+          <div class="lesson">
+            <div class="lesson-head">
+              <h3>2-Hour Driving Lesson</h3>
+              <span class="dots" aria-hidden="true"></span>
+              <span class="price num">$110</span>
+            </div>
+            <p>120 minutes</p>
+          </div>
+          <div class="lesson">
+            <div class="lesson-head">
+              <h3>1-Hour Lesson + Test Car</h3>
+              <span class="dots" aria-hidden="true"></span>
+              <span class="price num">$120</span>
+            </div>
+            <p>60-minute lesson with test vehicle</p>
+          </div>
+          <div class="lesson">
+            <div class="lesson-head">
+              <h3>45-Minute Lesson + Test Car</h3>
+              <span class="dots" aria-hidden="true"></span>
+              <span class="price num">$110</span>
+            </div>
+            <p>45-minute lesson with test vehicle</p>
+          </div>
+        </div>
+
+        <p class="price-group">Packages</p>
+        <div class="lessons">
+          <div class="lesson">
+            <div class="lesson-head">
+              <h3>10 Driving Lessons Package<span class="badge-popular">POPULAR PACKAGE</span></h3>
+              <span class="dots" aria-hidden="true"></span>
+              <span class="price num">$780</span>
+            </div>
+            <p>10 lessons, 90 minutes each, 15 hours</p>
+          </div>
+          <div class="lesson">
+            <div class="lesson-head">
+              <h3>8 Driving Lessons Package</h3>
+              <span class="dots" aria-hidden="true"></span>
+              <span class="price num">$630</span>
+            </div>
+            <p>8 lessons, 90 minutes each, 12 hours</p>
+          </div>
+          <div class="lesson">
+            <div class="lesson-head">
+              <h3>5 Driving Lessons Package</h3>
+              <span class="dots" aria-hidden="true"></span>
+              <span class="price num">$390</span>
+            </div>
+            <p>5 lessons, 90 minutes each, 7.5 hours</p>
+          </div>
+          <div class="lesson">
+            <div class="lesson-head">
+              <h3>5 Extended Driving Lessons</h3>
+              <span class="dots" aria-hidden="true"></span>
+              <span class="price num">$540</span>
+            </div>
+            <p>5 lessons, 120 minutes each, 10 hours</p>
+          </div>
+          <div class="lesson">
+            <div class="lesson-head">
+              <h3>8 Extended Driving Lessons</h3>
+              <span class="dots" aria-hidden="true"></span>
+              <span class="price num">$860</span>
+            </div>
+            <p>8 lessons, 120 minutes each, 16 hours</p>
+          </div>
+        </div>
+
+        <div class="pickup-note"><b>Pickup across Winnipeg:</b> We can pick you up directly from your address for your driving lessons — or meet at the road test area.</div>
       </section>
 
       <!-- FIND YOUR FIRST LESSON — 3-question quiz -->
@@ -572,7 +667,7 @@
             <p class="note" id="quizNote"></p>
             <div class="row">
               <a class="btn btn-primary btn-small book-btn" href="https://cal.com/prasan-rntkt0/windsor-driving-lesson" target="_blank" rel="noopener">Book a lesson</a>
-              <a class="btn btn-quiet btn-small" href="tel:+14319967341">Call for prices</a>
+              <a class="btn btn-quiet btn-small" href="#prices">See prices</a>
               <button class="quiz-reset" type="button" id="quizReset">Start over</button>
             </div>
           </div>
@@ -587,7 +682,7 @@
           <li>
             <span class="n">STEP 1</span>
             <h3>Call or book</h3>
-            <p>Book online, or call for today's price and a time that fits your week. Scheduling is flexible, seven days a week.</p>
+            <p>Book online, or call to pick a time that fits your week. Scheduling is flexible, seven days a week. Pickup is available across Winnipeg — we can pick you up directly from your address for your driving lessons, or meet at the road test area.</p>
           </li>
           <li>
             <span class="n">STEP 2</span>
@@ -654,7 +749,7 @@
         <p class="lede">The short answers. Anything else, call and ask.</p>
         <details class="faq">
           <summary>How much do lessons cost?</summary>
-          <div class="a"><p>We don't list prices online — the right number of lessons depends on where you're starting from. Call or text <a href="tel:+14319967341">431-996-7341</a> for today's price for the lesson you need. No pressure to book.</p></div>
+          <div class="a"><p>Single lessons are $80 for 1.5 hours and $110 for 2 hours. Lessons with the test car are $120 for 1 hour and $110 for 45 minutes. Packages range from $390 to $860 — see <a href="#prices">Prices &amp; packages</a> above for the full list.</p></div>
         </details>
         <details class="faq">
           <summary>I've never driven at all. Is that okay?</summary>
@@ -674,7 +769,7 @@
         </details>
         <details class="faq">
           <summary>Do you pick students up for lessons?</summary>
-          <div class="a"><p>We don't publish pickup areas, so call <a href="tel:+14319967341">431-996-7341</a> and ask for your address — we'll tell you what's possible.</p></div>
+          <div class="a"><p>Yes — pickup is available across Winnipeg. We can pick you up directly from your address for your driving lessons, or meet at the road test area. Let us know your address when you book.</p></div>
         </details>
         <details class="faq">
           <summary>How flexible is scheduling?</summary>
@@ -685,7 +780,7 @@
       <!-- VISIT -->
       <section id="visit" class="wrap reveal">
         <h2>Visit</h2>
-        <p class="lede">Call or text for prices and lesson times.</p>
+        <p class="lede">Call or text to book a lesson time. Pickup is available across Winnipeg — we can pick you up directly from your address, or meet at the road test area.</p>
         <div class="contact-grid">
           <div>
             <div class="contact-line"><b>Call</b><a class="num" href="tel:+14319967341">431-996-7341</a></div>
@@ -716,7 +811,7 @@
       <div class="wrap">
         <p class="foot-mark">Windsor DC Driving School</p>
         <p>346 Windflower Rd, Winnipeg, MB R3Y 0X6 · Teaching Winnipeg drivers since 2016</p>
-        <p>Call for prices: <a class="num" href="tel:+14319967341">431-996-7341</a> · <a href="mailto:dksubedi7@gmail.com">dksubedi7@gmail.com</a></p>
+        <p>Call: <a class="num" href="tel:+14319967341">431-996-7341</a> · <a href="mailto:dksubedi7@gmail.com">dksubedi7@gmail.com</a> · <a href="#prices">See prices &amp; packages</a></p>
       </div>
     </footer>
 
