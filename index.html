@@ -533,6 +533,13 @@ header{
   display:block;
 }
 
+.hero-art img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  display:block;
+}
+
 /* ==========================================
    BENEFITS
 ========================================== */
@@ -1715,6 +1722,7 @@ dialog p{
   .hero-review{margin-top:14px;min-height:48px;align-items:center;font-size:15px;flex-wrap:wrap}
   .hero-art{max-height:185px;overflow:hidden;margin-top:6px}
   .hero-art svg{width:100%;height:auto}
+  .hero-art img{width:100%;height:100%;object-fit:cover;border-radius:20px;display:block}
 
   /* Benefits: left-aligned 2-up */
   .benefits-grid{padding:26px 0;gap:22px 14px}
@@ -1976,23 +1984,7 @@ View pricing
 <!-- BUILT-IN WINNIPEG CAR ILLUSTRATION -->
 
 <div class="hero-art">
-<svg viewBox="0 0 900 560" preserveAspectRatio="xMidYMax meet" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration of a DC Driving School training car beside the Winnipeg skyline">
-<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#a7d4ff"/><stop offset="1" stop-color="#edf8ff"/></linearGradient>
-<linearGradient id="carPaint" x1="0" y1="0" x2=".25" y2="1"><stop stop-color="#ffffff"/><stop offset=".5" stop-color="#f9fcff"/><stop offset="1" stop-color="#b5c6d9"/></linearGradient>
-<linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#15304b"/><stop offset=".45" stop-color="#416889"/><stop offset="1" stop-color="#0d2037"/></linearGradient></defs>
-<rect width="900" height="560" fill="url(#sky)"/>
-<g fill="#8eaccb" opacity=".55"><rect x="40" y="200" width="70" height="240"/><rect x="130" y="150" width="55" height="290"/><rect x="700" y="170" width="65" height="270"/><rect x="785" y="220" width="80" height="220"/></g>
-<ellipse cx="450" cy="500" rx="390" ry="34" fill="#122b4a" opacity=".18"/>
-<path d="M105 440 Q120 390 210 378 L330 300 Q380 262 480 260 L620 262 Q690 266 750 320 L830 380 Q870 396 868 440 L862 472 Q855 488 820 488 L790 488 A62 62 0 0 0 666 488 L400 488 A62 62 0 0 0 276 488 L150 488 Q112 486 105 440Z" fill="url(#carPaint)" stroke="#9ab0cb" stroke-width="2"/>
-<path d="M350 305 L420 278 L540 278 L540 340 L310 340Z" fill="url(#glass)"/>
-<path d="M560 278 L625 282 Q675 290 720 340 L560 340Z" fill="url(#glass)"/>
-<rect x="470" y="225" width="150" height="34" rx="8" fill="#ffffff" stroke="#c5d5e9"/>
-<text x="545" y="248" text-anchor="middle" font-family="Arial" font-size="17" font-style="italic" font-weight="900" fill="#0c2856">DC DRIVING SCHOOL</text>
-<g><circle cx="338" cy="488" r="52" fill="#26364c"/><circle cx="338" cy="488" r="26" fill="#dbe7f5"/><circle cx="728" cy="488" r="52" fill="#26364c"/><circle cx="728" cy="488" r="26" fill="#dbe7f5"/></g>
-<text x="430" y="430" font-family="Arial" font-size="64" font-weight="900" letter-spacing="-4" fill="#095bf5">DC</text>
-<text x="525" y="408" font-family="Arial" font-size="22" font-weight="900" fill="#0a2655">DRIVING</text>
-<text x="525" y="434" font-family="Arial" font-size="22" font-weight="900" fill="#0a2655">SCHOOL</text>
-</svg>
+<img src="images/training-car-prius.jpg" alt="Windsor DC Driving School training car with roof sign in Winnipeg" width="1024" height="576" fetchpriority="high" decoding="async">
 </div>
 
 </section>
