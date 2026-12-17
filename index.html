@@ -1777,7 +1777,6 @@ dialog p{
   .send-buttons{grid-template-columns:1fr;gap:10px}
   .send-buttons .btn{min-height:56px;font-size:16px}
   .booking-links .text-link{display:inline-flex;align-items:center;min-height:48px}
-  #editBooking{min-height:48px}
 
   /* Sticky Call / Text / Book bar */
   .mobile-actions{
@@ -1807,6 +1806,19 @@ dialog p{
   }
 }
 
+
+/* About instructor + gallery (2026-12-17) */
+.about-image{aspect-ratio:4/5;min-height:0}
+.about-image>img{object-position:center 20%}
+.lang-label{font-weight:700;margin:24px 0 10px}
+.lang-chips{display:flex;flex-wrap:wrap;gap:10px;list-style:none;margin:0 0 26px;padding:0}
+.lang-chips li{border:2px solid var(--blue,#095bf5);color:var(--blue,#095bf5);border-radius:999px;padding:10px 18px;font-weight:700;font-size:16px;min-height:48px;display:inline-flex;align-items:center}
+.gallery-grid{display:grid;grid-template-columns:1fr;gap:18px}
+.gallery-grid figure{margin:0;border-radius:20px;overflow:hidden;background:#eef4ff}
+.gallery-grid img{width:100%;height:auto;display:block;aspect-ratio:4/3;object-fit:cover}
+.gallery-grid figcaption{padding:14px 16px;font-size:15px;color:var(--muted);line-height:1.5}
+@media(min-width:760px){.gallery-grid{grid-template-columns:repeat(3,1fr)}}
+a.rate{text-decoration:none;color:inherit}
 </style>
 </head>
 
@@ -1900,7 +1912,7 @@ aria-label="Call 204-290-8413">
 <span>(204) 290-8413</span>
 </a>
 
-<button class="btn btn-blue" data-book>Book a lesson</button>
+<a class="btn btn-blue" href="sms:+12042908413?&body=Hi%2C%20I%27d%20like%20to%20book%20driving%20lessons%20with%20Windsor%20DC.%0APlan%3A%20not%20sure%20yet%0AName%3A%20%0APickup%20area%3A%20%0APreferred%20day/time%3A%20">Book a lesson</a>
 
 <button class="menu-button" id="menuButton"
 aria-label="Open navigation"
@@ -1938,10 +1950,10 @@ instructor, from your first drive to your road test. Lessons from
 
 <div class="hero-buttons">
 
-<button class="btn btn-blue" data-book>
+<a class="btn btn-blue" href="sms:+12042908413?&body=Hi%2C%20I%27d%20like%20to%20book%20driving%20lessons%20with%20Windsor%20DC.%0APlan%3A%20not%20sure%20yet%0AName%3A%20%0APickup%20area%3A%20%0APreferred%20day/time%3A%20">
 <svg class="icon"><use href="#calendarIcon"/></svg>
 Book a lesson
-</button>
+</a>
 
 <a href="#pricing" class="btn btn-white">
 View pricing
@@ -2070,21 +2082,21 @@ View pricing
 
 <div class="rates">
 
-<button class="rate" data-plan="90-minute lesson">
+<a class="rate" data-plan="90-minute lesson" href="sms:+12042908413?&body=Hi%2C%20I%27d%20like%20to%20book%20driving%20lessons%20with%20Windsor%20DC.%0APlan%3A%2090-minute%20lesson%20%E2%80%94%20%2480%0AName%3A%20%0APickup%20area%3A%20%0APreferred%20day/time%3A%20">
 <span>90 minutes</span>
 <strong>$80</strong>
-</button>
+</a>
 
-<button class="rate" data-plan="2-hour lesson">
+<a class="rate" data-plan="2-hour lesson" href="sms:+12042908413?&body=Hi%2C%20I%27d%20like%20to%20book%20driving%20lessons%20with%20Windsor%20DC.%0APlan%3A%202-hour%20lesson%20%E2%80%94%20%24110%0AName%3A%20%0APickup%20area%3A%20%0APreferred%20day/time%3A%20">
 <span>2 hours</span>
 <strong>$110</strong>
-</button>
+</a>
 
 </div>
 
-<button class="btn btn-white" data-book="90-minute lesson">
+<a class="btn btn-white" data-plan="90-minute lesson" href="sms:+12042908413?&body=Hi%2C%20I%27d%20like%20to%20book%20driving%20lessons%20with%20Windsor%20DC.%0APlan%3A%2090-minute%20lesson%20%E2%80%94%20%2480%0AName%3A%20%0APickup%20area%3A%20%0APreferred%20day/time%3A%20">
 Book a lesson
-</button>
+</a>
 
 </article>
 
@@ -2112,40 +2124,40 @@ Book a lesson
 
 <div class="rates package-rates" id="packages90">
 
-<button class="rate" data-plan="5 × 90-minute lessons">
+<a class="rate" data-plan="5 × 90-minute lessons" href="sms:+12042908413?&body=Hi%2C%20I%27d%20like%20to%20book%20driving%20lessons%20with%20Windsor%20DC.%0APlan%3A%205%20%C3%97%2090-minute%20lessons%20%E2%80%94%20%24390%0AName%3A%20%0APickup%20area%3A%20%0APreferred%20day/time%3A%20">
 <span>5 lessons<small>7.5 hours total</small></span>
 <strong>$390</strong>
-</button>
+</a>
 
-<button class="rate" data-plan="8 × 90-minute lessons">
+<a class="rate" data-plan="8 × 90-minute lessons" href="sms:+12042908413?&body=Hi%2C%20I%27d%20like%20to%20book%20driving%20lessons%20with%20Windsor%20DC.%0APlan%3A%208%20%C3%97%2090-minute%20lessons%20%E2%80%94%20%24630%0AName%3A%20%0APickup%20area%3A%20%0APreferred%20day/time%3A%20">
 <span>8 lessons<small>12 hours total</small></span>
 <strong>$630</strong>
-</button>
+</a>
 
-<button class="rate" data-plan="10 × 90-minute lessons">
+<a class="rate" data-plan="10 × 90-minute lessons" href="sms:+12042908413?&body=Hi%2C%20I%27d%20like%20to%20book%20driving%20lessons%20with%20Windsor%20DC.%0APlan%3A%2010%20%C3%97%2090-minute%20lessons%20%E2%80%94%20%24780%0AName%3A%20%0APickup%20area%3A%20%0APreferred%20day/time%3A%20">
 <span>10 lessons<small>15 hours total</small></span>
 <strong>$780</strong>
-</button>
+</a>
 
 </div>
 
 <div class="rates package-rates" id="packages120" hidden>
 
-<button class="rate" data-plan="5 × 2-hour lessons">
+<a class="rate" data-plan="5 × 2-hour lessons" href="sms:+12042908413?&body=Hi%2C%20I%27d%20like%20to%20book%20driving%20lessons%20with%20Windsor%20DC.%0APlan%3A%205%20%C3%97%202-hour%20lessons%20%E2%80%94%20%24540%0AName%3A%20%0APickup%20area%3A%20%0APreferred%20day/time%3A%20">
 <span>5 lessons<small>10 hours total</small></span>
 <strong>$540</strong>
-</button>
+</a>
 
-<button class="rate" data-plan="8 × 2-hour lessons">
+<a class="rate" data-plan="8 × 2-hour lessons" href="sms:+12042908413?&body=Hi%2C%20I%27d%20like%20to%20book%20driving%20lessons%20with%20Windsor%20DC.%0APlan%3A%208%20%C3%97%202-hour%20lessons%20%E2%80%94%20%24860%0AName%3A%20%0APickup%20area%3A%20%0APreferred%20day/time%3A%20">
 <span>8 lessons<small>16 hours total</small></span>
 <strong>$860</strong>
-</button>
+</a>
 
 </div>
 
-<button class="btn btn-blue" id="packageBooking">
+<a class="btn btn-blue" id="packageBooking" href="sms:+12042908413?&body=Hi%2C%20I%27d%20like%20to%20book%20driving%20lessons%20with%20Windsor%20DC.%0APlan%3A%205%20%C3%97%2090-minute%20lessons%20%E2%80%94%20%24390%0AName%3A%20%0APickup%20area%3A%20%0APreferred%20day/time%3A%20">
 Book a package
-</button>
+</a>
 
 </article>
 
@@ -2161,21 +2173,21 @@ Book a package
 
 <div class="rates">
 
-<button class="rate" data-plan="45-minute lesson + test car">
+<a class="rate" data-plan="45-minute lesson + test car" href="sms:+12042908413?&body=Hi%2C%20I%27d%20like%20to%20book%20driving%20lessons%20with%20Windsor%20DC.%0APlan%3A%2045-minute%20lesson%20%2B%20test%20car%20%E2%80%94%20%24110%0AName%3A%20%0APickup%20area%3A%20%0APreferred%20day/time%3A%20">
 <span>45 minutes + car</span>
 <strong>$110</strong>
-</button>
+</a>
 
-<button class="rate" data-plan="1-hour lesson + test car">
+<a class="rate" data-plan="1-hour lesson + test car" href="sms:+12042908413?&body=Hi%2C%20I%27d%20like%20to%20book%20driving%20lessons%20with%20Windsor%20DC.%0APlan%3A%201-hour%20lesson%20%2B%20test%20car%20%E2%80%94%20%24120%0AName%3A%20%0APickup%20area%3A%20%0APreferred%20day/time%3A%20">
 <span>1 hour + car</span>
 <strong>$120</strong>
-</button>
+</a>
 
 </div>
 
-<button class="btn btn-white" data-book="45-minute lesson + test car">
+<a class="btn btn-white" data-plan="45-minute lesson + test car" href="sms:+12042908413?&body=Hi%2C%20I%27d%20like%20to%20book%20driving%20lessons%20with%20Windsor%20DC.%0APlan%3A%2045-minute%20lesson%20%2B%20test%20car%20%E2%80%94%20%24110%0AName%3A%20%0APickup%20area%3A%20%0APreferred%20day/time%3A%20">
 Book a test car
-</button>
+</a>
 
 </article>
 
@@ -2190,62 +2202,89 @@ for the price. Need help choosing? Call us.
 </div>
 </section>
 
-<!-- ABOUT US -->
+<!-- ABOUT / MEET YOUR INSTRUCTOR -->
 
 <section class="section" id="about">
 
 <div class="container about-grid">
 
 <div class="about-image">
-
-<div class="about-fallback">
-<div class="logo-dc">DC</div>
-<h3>Driving School</h3>
-<p>Winnipeg, Manitoba</p>
-</div>
-
-<img
-src="https://windsordcdrivingschool.com/wp-content/uploads/2025/04/WhatsApp-Image-2025-04-20-at-21.31.24_71b7f376-1-1024x576.jpg"
-alt="Windsor DC Driving School white training vehicle in Winnipeg"
-width="1024" height="576" loading="lazy" decoding="async"
-onerror="this.hidden=true">
-
+<img src="images/instructor.jpg"
+alt="Dil, MPI-certified instructor at Windsor DC Driving School in Winnipeg"
+width="800" height="1091" loading="lazy" decoding="async">
 </div>
 
 <div class="about-copy">
 
 <div class="eyebrow">About DC Driving School</div>
 
-<h2>Learn on the roads you'll drive every day.</h2>
+<h2>Meet your instructor.</h2>
 
 <p>
-At Windsor DC Driving School, we start with what you want to work on.
-Whether you're driving for the first time, returning to driving after a
-break or preparing for your Manitoba road test, we'll help you build
-your skills at your own pace.
+Hi, I'm Dil, your MPI-certified instructor at Windsor DC Driving School.
+I teach Class 5 lessons for everyone, including newcomers to Canada,
+from your first drive to your road test. Lessons start at $80, with
+pickup all over Winnipeg, and I'm open all holidays. Pay by cash or
+e-transfer. Students have rated the school 5.0 stars from 903 Google
+reviews. Road test preparation is available, including the MPI 5-hour
+verification package — call or text for the price.
 </p>
 
-<ul class="check-list">
+<p class="lang-label">Languages I teach in:</p>
 
-<li>Get comfortable with turns, stops and parking.</li>
-
-<li>Learn to recognize hazards and judge gaps in traffic.</li>
-
-<li>Practise lane changes and defensive driving.</li>
-
-<li>Prepare for your Class 5 road test.</li>
-
-<li>Lessons for everyone, including newcomers to Canada.</li>
-
-<li>MPI-certified instructor. Lessons in Nepali, Hindi, English or Urdu.</li>
-
-<li>Pickup all over Winnipeg, open all holidays. Cash or e-transfer.</li>
-
+<ul class="lang-chips">
+<li>English</li>
+<li>Nepali</li>
+<li>Hindi</li>
+<li>Urdu</li>
 </ul>
 
-<button class="btn btn-blue" data-book>
+<p>
+Lessons are available in English, Nepali, Hindi and Urdu, so you can
+learn in the language you're most comfortable with.
+</p>
+
+<a class="btn btn-blue" href="sms:+12042908413?&body=Hi%2C%20I%27d%20like%20to%20book%20driving%20lessons%20with%20Windsor%20DC.%0APlan%3A%20not%20sure%20yet%0AName%3A%20%0APickup%20area%3A%20%0APreferred%20day/time%3A%20">
 Book a lesson
-</button>
+</a>
+
+</div>
+</div>
+</section>
+
+<!-- PHOTOS -->
+
+<section class="section light-section" id="photos">
+
+<div class="container">
+
+<div class="section-heading">
+<h2>Our cars and lessons.</h2>
+<p>Real photos from Windsor DC Driving School in Winnipeg.</p>
+</div>
+
+<div class="gallery-grid">
+
+<figure>
+<img src="images/training-car-prius.jpg"
+alt="Windsor DC Driving School white Toyota Prius training car with roof sign in Winnipeg"
+width="1024" height="576" loading="lazy" decoding="async">
+<figcaption>Our white Prius training car, with the Windsor DC roof sign.</figcaption>
+</figure>
+
+<figure>
+<img src="images/training-car-civic.jpg"
+alt="Windsor DC Driving School white Honda Civic training car with roof sign"
+width="1000" height="750" loading="lazy" decoding="async">
+<figcaption>Training car with dual brakes and dual mirror.</figcaption>
+</figure>
+
+<figure>
+<img src="images/lesson-whiteboard.jpg"
+alt="Instructor explaining an intersection on a whiteboard with toy cars during a lesson"
+width="700" height="935" loading="lazy" decoding="async">
+<figcaption>Working through intersections on the whiteboard before driving them.</figcaption>
+</figure>
 
 </div>
 </div>
@@ -2672,7 +2711,7 @@ for the current price and availability.
 </a>
 
 <a class="btn btn-outline"
-href="sms:+12042908413?body=Hi%20DC%20Driving%20School%2C%20I%20would%20like%20to%20book%20a%20driving%20lesson.">
+href="sms:+12042908413?&body=Hi%2C%20I%27d%20like%20to%20book%20driving%20lessons%20with%20Windsor%20DC.%0APlan%3A%20not%20sure%20yet%0AName%3A%20%0APickup%20area%3A%20%0APreferred%20day/time%3A%20">
 
 <svg class="icon"><use href="#messageIcon"/></svg>
 Text us
@@ -2759,7 +2798,7 @@ Class 5 licensing
 dksubedi7@gmail.com
 </a>
 
-<a href="sms:+12042908413">Text your instructor</a>
+<a href="sms:+12042908413?&body=Hi%2C%20I%27d%20like%20to%20book%20driving%20lessons%20with%20Windsor%20DC.%0APlan%3A%20not%20sure%20yet%0AName%3A%20%0APickup%20area%3A%20%0APreferred%20day/time%3A%20">Text your instructor</a>
 
 <p>Serving Winnipeg, Manitoba<br>Open all holidays · Cash or e-transfer<br>Nepali · Hindi · English · Urdu</p>
 <p>Mon–Fri 8:00 a.m.–8:00 p.m.<br>Sat 8:00 a.m.–5:30 p.m.<br>Sun 8:00 a.m.–5:00 p.m.</p>
@@ -2797,199 +2836,17 @@ All rights reserved.
 Call
 </a>
 
-<a class="btn btn-white" href="sms:+12042908413?body=Hi%20DC%20Driving%20School%2C%20I%20would%20like%20to%20book%20a%20driving%20lesson.">
+<a class="btn btn-white" href="sms:+12042908413?&body=Hi%2C%20I%27d%20like%20to%20book%20driving%20lessons%20with%20Windsor%20DC.%0APlan%3A%20not%20sure%20yet%0AName%3A%20%0APickup%20area%3A%20%0APreferred%20day/time%3A%20">
 <svg class="icon"><use href="#messageIcon"/></svg>
 Text
 </a>
 
-<button class="btn btn-blue" data-book>
+<a class="btn btn-blue" href="sms:+12042908413?&body=Hi%2C%20I%27d%20like%20to%20book%20driving%20lessons%20with%20Windsor%20DC.%0APlan%3A%20not%20sure%20yet%0AName%3A%20%0APickup%20area%3A%20%0APreferred%20day/time%3A%20">
 <svg class="icon"><use href="#calendarIcon"/></svg>
 Book a lesson
-</button>
-
-</div>
-
-<!-- BOOKING FORM -->
-
-<dialog id="bookingDialog" aria-labelledby="bookingTitle">
-
-<div class="dialog-top">
-
-<h2 id="bookingTitle">Book a lesson</h2>
-
-<button class="close" data-close aria-label="Close booking">×</button>
-
-</div>
-
-<form id="bookingForm">
-
-<div id="bookingFields">
-
-<p>Choose your lesson and request a time that works for you.</p>
-
-<label class="field">
-
-Lesson or package
-
-<select id="lessonSelect">
-<option value="">Help me choose</option>
-</select>
-
-</label>
-
-<div class="booking-total">
-
-<span>Lesson price</span>
-
-<strong id="bookingPrice">Ask us</strong>
-
-</div>
-
-<label class="field">
-
-Your name
-
-<input
-id="studentName"
-placeholder="First name"
-maxlength="65"
-autocomplete="given-name">
-
-</label>
-
-<label class="field">
-
-Your mobile number
-
-<input
-id="studentPhone"
-type="tel"
-placeholder="e.g. 204-555-0123"
-maxlength="20"
-autocomplete="tel"
-inputmode="tel">
-
-</label>
-
-<div class="date-row">
-
-<label class="field">
-
-<span id="dateLabel">Preferred date</span>
-
-<input type="date" id="lessonDate">
-
-</label>
-
-<label class="field">
-
-<span id="timeLabel">Start time</span>
-
-<input type="time" id="lessonTime">
-
-</label>
-
-</div>
-
-<p class="field-note">Optional · Winnipeg time</p>
-
-<label class="field">
-
-<span id="locationLabel">Pickup area</span>
-
-<input
-id="pickup"
-maxlength="100"
-placeholder="e.g. St. Vital">
-
-</label>
-
-<label class="field">
-
-Anything we should know? (optional)
-
-<input
-id="studentNote"
-maxlength="200"
-placeholder="e.g. Nervous beginner, test booked already">
-
-</label>
-
-<button class="btn btn-blue full-btn" type="submit">
-Review request
-</button>
-
-<p class="field-note">
-Your instructor will confirm availability.
-</p>
-
-</div>
-
-<div id="bookingReview" hidden>
-
-<p>Review your message before sending it.</p>
-
-<div class="message-box" id="messagePreview"></div>
-
-<button class="text-link" type="button" id="editBooking">
-Edit details
-</button>
-
-<div class="send-buttons">
-
-<a id="sendText" class="btn btn-blue" href="sms:+12042908413">
-<svg class="icon"><use href="#messageIcon"/></svg>
-Open text
-</a>
-
-<a id="sendEmail" class="btn btn-white" href="mailto:dksubedi7@gmail.com">
-Open email
 </a>
 
 </div>
-
-<div class="booking-links">
-
-<button type="button" class="text-link" id="copyBooking">
-Copy request
-</button>
-
-<a class="text-link" href="tel:+12042908413">
-Call instructor
-</a>
-
-</div>
-
-<p id="copyStatus" role="status"></p>
-
-<label class="field" id="manualCopy" hidden>
-
-Select and copy your request
-
-<textarea id="copyArea" readonly rows="6"></textarea>
-
-</label>
-
-<a
-id="calendarDownload"
-class="text-link"
-download="DC-Lesson-Reminder.ics"
-style="display:block;margin:18px 0"
-hidden>
-Save tentative calendar reminder
-</a>
-
-<p class="field-note">
-Send the message in your chosen app. Your lesson is confirmed
-when the instructor replies.
-</p>
-
-</div>
-
-</form>
-</dialog>
-
-<!-- PRIVACY AND BOOKING TERMS -->
 
 <dialog id="legalDialog" aria-labelledby="legalHeading">
 
@@ -3006,8 +2863,8 @@ when the instructor replies.
 <h3>Booking information</h3>
 
 <p>
-Your booking request is prepared in your browser. This website
-does not save booking details to a customer database.
+Tapping Book opens your messaging app with a prefilled text.
+This website does not save booking details to a customer database.
 </p>
 
 <h3>Your privacy</h3>
@@ -3080,7 +2937,6 @@ Contact the school directly to discuss any changes to your appointment.
 ========================================== */
 
 const PHONE = "+12042908413";
-const EMAIL = "dksubedi7@gmail.com";
 
 const $ = id => document.getElementById(id);
 
@@ -3205,10 +3061,6 @@ document.querySelectorAll("[data-plan]").forEach(row=>{
 
   prices[name] = price;
 
-  $("lessonSelect").add(
-    new Option(name+" — $"+price,name)
-  );
-
   row.addEventListener("click",()=>{
 
     trackEvent("select_package",{
@@ -3217,12 +3069,55 @@ document.querySelectorAll("[data-plan]").forEach(row=>{
       currency:"CAD"
     });
 
-    openBooking(name);
-
   });
 });
 
 let selectedDuration = "90";
+
+const packagePlans = {
+  "90":"5 \u00d7 90-minute lessons",
+  "120":"5 \u00d7 2-hour lessons"
+};
+
+function smsHref(planLabel){
+
+  const lines = [
+    "Hi, I'd like to book driving lessons with Windsor DC.",
+    "Plan: "+(planLabel||"not sure yet"),
+    "Name: ",
+    "Pickup area: ",
+    "Preferred day/time: "
+  ];
+
+  const apple =
+    /iPhone|iPad|iPod/.test(navigator.userAgent) ||
+    (
+      navigator.platform==="MacIntel" &&
+      navigator.maxTouchPoints>1
+    );
+
+  return "sms:"+PHONE+(apple?"&":"?")+
+    "body="+encodeURIComponent(lines.join("\n"));
+}
+
+function refreshSmsLinks(){
+
+  document.querySelectorAll('a[href^="sms:"]').forEach(link=>{
+
+    const plan = link.dataset.plan;
+
+    if(plan && prices[plan]){
+      link.href = smsHref(plan+" \u2014 $"+prices[plan]);
+    }else if(link.id==="packageBooking"){
+      const name = packagePlans[selectedDuration];
+      link.href = smsHref(name+" \u2014 $"+prices[name]);
+    }else if(!link.dataset.keepSms){
+      link.href = smsHref("");
+    }
+
+  });
+
+}
 
 document.querySelectorAll("[data-duration]").forEach(button=>{
 
@@ -3249,94 +3144,13 @@ document.querySelectorAll("[data-duration]").forEach(button=>{
 
     });
 
-  });
-
-});
-
-$("packageBooking").addEventListener("click",()=>{
-
-  openBooking(
-    selectedDuration==="90"
-      ? "5 × 90-minute lessons"
-      : "5 × 2-hour lessons"
-  );
-
-});
-
-/* ==========================================
-   WINNIPEG DATE AND TIME
-========================================== */
-
-function winnipegDate(){
-
-  const parts = new Intl.DateTimeFormat("en-CA",{
-    timeZone:"America/Winnipeg",
-    year:"numeric",
-    month:"2-digit",
-    day:"2-digit"
-  }).formatToParts(new Date());
-
-  const get = key =>
-    parts.find(part=>part.type===key).value;
-
-  return get("year")+"-"+get("month")+"-"+get("day");
-}
-
-function winnipegTime(){
-
-  return new Intl.DateTimeFormat("en-GB",{
-    timeZone:"America/Winnipeg",
-    hour:"2-digit",
-    minute:"2-digit",
-    hourCycle:"h23"
-  }).format(new Date());
-
-}
-
-/* ==========================================
-   BOOKING SYSTEM
-========================================== */
-
-let bookingMessage = "";
-let reminderURL = "";
-let previousTestCar = false;
-
-function openBooking(plan=""){
-
-  toggleMenu(false);
-
-  $("lessonSelect").value = plan;
-
-  $("lessonDate").min = winnipegDate();
-
-  $("bookingFields").hidden = false;
-  $("bookingReview").hidden = true;
-
-  $("copyStatus").textContent = "";
-  $("manualCopy").hidden = true;
-
-  $("lessonTime").setCustomValidity("");
-
-  updateBooking();
-
-  $("bookingDialog").showModal();
-
-  $("bookingDialog").scrollTop = 0;
-
-  trackEvent("booking_started",{
-    lesson_type:plan||"undecided"
-  });
-}
-
-document.querySelectorAll("[data-book]").forEach(button=>{
-
-  button.addEventListener("click",()=>{
-
-    openBooking(button.dataset.book||"");
+    refreshSmsLinks();
 
   });
 
 });
+
+refreshSmsLinks();
 
 document.querySelectorAll("[data-close]").forEach(button=>{
 
@@ -3347,315 +3161,6 @@ document.querySelectorAll("[data-close]").forEach(button=>{
   });
 
 });
-
-function updateBooking(){
-
-  const plan = $("lessonSelect").value;
-
-  const testCar = plan.includes("test car");
-
-  $("bookingPrice").textContent =
-    prices[plan] ? "$"+prices[plan] : "Ask us";
-
-  $("dateLabel").textContent =
-    testCar ? "Road test date" : "Preferred date";
-
-  $("timeLabel").textContent =
-    testCar ? "Test time" : "Start time";
-
-  $("locationLabel").textContent =
-    testCar ? "MPI test location" : "Pickup area";
-
-  $("pickup").placeholder =
-    testCar ? "e.g. Bison Drive" : "e.g. St. Vital";
-
-  if(testCar !== previousTestCar){
-
-    $("lessonDate").value="";
-    $("lessonTime").value="";
-    $("pickup").value="";
-
-    previousTestCar=testCar;
-
-  }
-
-  $("lessonTime").setCustomValidity("");
-}
-
-$("lessonSelect").addEventListener("change",updateBooking);
-
-$("lessonTime").addEventListener("input",()=>{
-
-  $("lessonTime").setCustomValidity("");
-
-});
-
-$("lessonDate").addEventListener("input",()=>{
-
-  $("lessonTime").setCustomValidity("");
-
-});
-
-$("bookingForm").addEventListener("submit",event=>{
-
-  event.preventDefault();
-
-  const name = $("studentName").value.trim();
-  const phone = $("studentPhone").value.trim();
-  const plan = $("lessonSelect").value;
-  const date = $("lessonDate").value;
-  const time = $("lessonTime").value;
-  const location = $("pickup").value.trim();
-  const note = $("studentNote").value.trim();
-
-  const testCar = plan.includes("test car");
-
-  $("lessonDate").min = winnipegDate();
-
-  $("lessonTime").setCustomValidity("");
-
-  if(
-    date===winnipegDate() &&
-    time &&
-    time<=winnipegTime()
-  ){
-
-    $("lessonTime").setCustomValidity(
-      "Please choose a later time."
-    );
-
-  }
-
-  if(!$("bookingForm").reportValidity()){
-    return;
-  }
-
-  const when = [date,time]
-    .filter(Boolean)
-    .join(" at ");
-
-  bookingMessage = [
-
-    "Hi DC Driving School! I would like to book a driving lesson.",
-
-    name ? "Name: "+name : "",
-
-    phone ? "Phone: "+phone : "",
-
-    plan
-      ? "Plan: "+plan+" — $"+prices[plan]
-      : "Plan: Help me choose",
-
-    when
-      ? (testCar?"MPI test: ":"Preferred start: ")+
-        when+(time?" (Winnipeg)":"")
-      : "",
-
-    location
-      ? (testCar?"MPI test location: ":"Pickup area: ")+location
-      : "",
-
-    note ? "Note: "+note : "",
-
-    testCar
-      ? "Is the car available for my test?"
-      : "What times do you have available?"
-
-  ].filter(Boolean).join("\n");
-
-  /* Free dashboard connection: the same details ride in the student's
-     own text as a tap-to-import link. No server, no account. */
-  const importParams = new URLSearchParams({
-    name, phone, plan: plan||"Help me choose",
-    date, time, pickup: location, note
-  });
-
-  bookingMessage += "\n\nAdd to dashboard: "+
-    "https://windsor-dc-dashboard.vercel.app/#import="+
-    encodeURIComponent(importParams.toString());
-
-  $("messagePreview").textContent = bookingMessage;
-
-  const body = encodeURIComponent(bookingMessage);
-
-  const apple =
-    /iPhone|iPad|iPod/.test(navigator.userAgent) ||
-    (
-      navigator.platform==="MacIntel" &&
-      navigator.maxTouchPoints>1
-    );
-
-  $("sendText").href =
-    "sms:"+PHONE+
-    (apple?"&":"?")+
-    "body="+body;
-
-  $("sendEmail").href =
-    "mailto:"+EMAIL+
-    "?subject="+
-    encodeURIComponent(
-      testCar
-        ? "Road test car request"
-        : "Driving lesson request"
-    )+
-    "&body="+body;
-
-  $("bookingFields").hidden = true;
-  $("bookingReview").hidden = false;
-
-  $("bookingDialog").scrollTop = 0;
-
-  $("copyStatus").textContent="";
-  $("manualCopy").hidden=true;
-
-  createReminder(date,time,testCar);
-
-  trackEvent("booking_reviewed",{
-    lesson_type:plan||"undecided",
-    value:prices[plan]||0,
-    currency:"CAD"
-  });
-
-});
-
-/* ==========================================
-   EDIT BOOKING
-========================================== */
-
-$("editBooking").addEventListener("click",()=>{
-
-  $("bookingFields").hidden = false;
-  $("bookingReview").hidden = true;
-
-  $("bookingDialog").scrollTop = 0;
-
-});
-
-/* ==========================================
-   COPY BOOKING REQUEST
-========================================== */
-
-$("copyBooking").addEventListener("click",async()=>{
-
-  try{
-
-    await navigator.clipboard.writeText(bookingMessage);
-
-    $("copyStatus").textContent =
-      "Request copied successfully.";
-
-    $("manualCopy").hidden=true;
-
-  }catch{
-
-    $("manualCopy").hidden=false;
-
-    $("copyArea").value=bookingMessage;
-
-    $("copyArea").focus();
-    $("copyArea").select();
-
-    $("copyStatus").textContent =
-      "Copy the selected message into your messaging app.";
-
-  }
-
-});
-
-/* ==========================================
-   CALENDAR REMINDERS
-========================================== */
-
-function createReminder(date,time,testCar){
-
-  const link = $("calendarDownload");
-
-  if(reminderURL){
-
-    URL.revokeObjectURL(reminderURL);
-
-    reminderURL="";
-
-  }
-
-  if(!date||!time){
-
-    link.hidden=true;
-
-    return;
-
-  }
-
-  const start =
-    date.replaceAll("-","")+
-    "T"+
-    time.replace(":","")+
-    "00";
-
-  const stamp = new Date()
-    .toISOString()
-    .replace(/[-:]/g,"")
-    .split(".")[0]+"Z";
-
-  const calendar = [
-
-    "BEGIN:VCALENDAR",
-
-    "VERSION:2.0",
-
-    "PRODID:-//DC Driving School//EN",
-
-    "BEGIN:VEVENT",
-
-    "UID:"+Date.now()+"@windsordcdrivingschool.com",
-
-    "DTSTAMP:"+stamp,
-
-    "DTSTART;TZID=America/Winnipeg:"+start,
-
-    "DURATION:PT15M",
-
-    "STATUS:TENTATIVE",
-
-    "TRANSP:TRANSPARENT",
-
-    "SUMMARY:Unconfirmed DC "+
-      (testCar?"test car":"driving lesson")+
-      " request",
-
-    "DESCRIPTION:Confirm with DC Driving School at 204-290-8413.",
-
-    "BEGIN:VALARM",
-
-    "TRIGGER:-P1D",
-
-    "ACTION:DISPLAY",
-
-    "DESCRIPTION:Check your driving lesson confirmation",
-
-    "END:VALARM",
-
-    "END:VEVENT",
-
-    "END:VCALENDAR",
-
-    ""
-
-  ].join("\r\n");
-
-  reminderURL = URL.createObjectURL(
-
-    new Blob(
-      [calendar],
-      {type:"text/calendar;charset=utf-8"}
-    )
-
-  );
-
-  link.href=reminderURL;
-  link.hidden=false;
-
-}
 
 /* ==========================================
    PRIVACY AND TERMS
@@ -3729,25 +3234,13 @@ document.addEventListener("click",event=>{
 
     trackEvent("click_sms");
 
-    if(link.id==="sendText"){
-
-      trackEvent("booking_app_opened",{
-        method:"sms"
-      });
-
-    }
+    trackEvent("booking_app_opened",{
+      method:"sms"
+    });
 
   }else if(href.startsWith("mailto:")){
 
     trackEvent("click_email");
-
-    if(link.id==="sendEmail"){
-
-      trackEvent("booking_app_opened",{
-        method:"email"
-      });
-
-    }
 
   }
 

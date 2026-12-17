@@ -24,29 +24,43 @@ Primary call/text number is 204-290-8413 (site, tel:/sms:, schema all match).
 Google Business Profile still shows (431) 996-7341 — align the profile to
 204-290-8413 at launch so site, profile, car and citations agree.
 
-## Booking flow
-Text-to-book dialog builds an sms: message (Name / Phone / Plan / Preferred
-start / Pickup area) that pastes directly into Dill's Dashboard importer
-(windsor-dc-dashboard.vercel.app). No form data is stored on the site.
+## Booking flow — SAS-style direct text (2026-12-17)
+No booking dialog/form. Every Book / Text / pricing button is a direct
+sms: link to 204-290-8413 with a prefilled set message (plan-specific on
+pricing buttons), e.g. "Hi, I'd like to book driving lessons with Windsor
+DC. / Plan: 8 \u00d7 90-minute lessons \u2014 $630 / Name: / Pickup area: /
+Preferred day/time: ". Generic Book buttons use "Plan: not sure yet".
+Static hrefs use the ?&body= pattern; JS rewrites to &body= on Apple
+devices and ?body= elsewhere. The student fills in name/pickup/time in
+their messaging app and sends. Dill pastes the received text into the
+dashboard importer (windsor-dc-dashboard.vercel.app) as before.
 
-## Dashboard connection (free, no backend) — 2026-12-17
+Tradeoff: the earlier tap-to-import dashboard link is REMOVED, because
+the site no longer collects the student's details, so there is nothing
+to encode. Paste importer is now the intake. No form data is stored.
 
-The booking dialog's text/email message keeps the human-readable importer
-format (Name / Phone / Plan / Preferred start / Pickup area / Note) and
-appends: `Add to dashboard: https://windsor-dc-dashboard.vercel.app/#import=<encoded fields>`.
-Dill taps that link in the student's text, unlocks the dashboard PIN, sees a
-confirm preview, and adds the request. No server, account or cost. Privacy:
-details travel in the student's own text message, same as before; the link
-contains only what the student typed. Dashboard data stays in that browser's
-localStorage only; its PIN is a privacy screen, not security. The plain
-paste importer remains as fallback.
+## Photos + About (2026-12-17)
+- images/instructor.jpg \u2014 photo Prasan uploaded 2026-12-17, cropped
+  head-and-shoulders, 800\u00d71091. About copy names him "Dil" (spelling in
+  the site's Google reviews; dashboard branding says "Dill" \u2014 confirm
+  preferred spelling).
+- images/training-car-prius.jpg \u2014 white Prius with Windsor DC roof sign,
+  previously hotlinked from windsordcdrivingschool.com uploads; now a
+  local file.
+- images/training-car-civic.jpg + images/lesson-whiteboard.jpg \u2014 from
+  the business's Places gallery (place_id 1913725252861312, Yelp-sourced):
+  Civic with roof sign (captioned dual brakes/dual mirror) and whiteboard
+  intersection lesson. Downloaded local; no hotlinks, no stock.
+- About facts are owner-confirmed only: MPI-certified, Class 5, newcomers,
+  pickup all Winnipeg, open all holidays, cash/e-transfer, 5.0/903,
+  from $80, MPI 5-hour package without price. Languages shown as chips +
+  sentence: English, Nepali, Hindi, Urdu.
 
 ## Mobile pass — 2026-12-17
 
 Most visitors are on phones: left-aligned single column, hero price ($80) /
 5.0-from-903 proof / Book CTA in the first screen, sticky Call / Text / Book
-bar with safe-area inset, 48px+ targets everywhere, full-screen booking
-sheet with 16px inputs (no iOS zoom), pricing cards and FAQ stack with no
+bar with safe-area inset, 48px+ targets everywhere, pricing cards and FAQ stack with no
 horizontal scroll at 360–390px. Owner facts added: MPI-certified instructor,
 Nepali/Hindi/English/Urdu, Class 5 only, newcomers welcome, pickup all of
 Winnipeg, open all holidays, cash + e-transfer, MPI 5-hour verification
