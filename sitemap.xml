@@ -1,5 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Submit only after domain switch to windsordcdrivingschool.com -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://windsordcdrivingschool.com/</loc></url>
+  <url><loc>https://windsordcdrivingschool.ca/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://windsordcdrivingschool.ca/driving-lessons-winnipeg/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://windsordcdrivingschool.ca/beginner-driving-lessons/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://windsordcdrivingschool.ca/adult-driving-lessons/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://windsordcdrivingschool.ca/road-test-preparation/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://windsordcdrivingschool.ca/road-test-car-rental/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://windsordcdrivingschool.ca/mpi-five-hour-training/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://windsordcdrivingschool.ca/driving-lesson-packages/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://windsordcdrivingschool.ca/refresher-driving-lessons/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://windsordcdrivingschool.ca/service-areas/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://windsordcdrivingschool.ca/about/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://windsordcdrivingschool.ca/reviews/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://windsordcdrivingschool.ca/faq/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://windsordcdrivingschool.ca/contact/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://windsordcdrivingschool.ca/privacy-policy/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://windsordcdrivingschool.ca/booking-terms/</loc><lastmod>2026-12-17</lastmod></url>
 </urlset>

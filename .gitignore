@@ -1,0 +1,12 @@
+.env
+.env.*
+*.pem
+*.key
+credentials*
+*secret*
+.DS_Store
+node_modules/
+.wrangler/
+*.log
+backup*
+*.zip

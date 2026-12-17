@@ -1,7 +1,4 @@
-# PREVIEW PHASE (free Vercel subdomain): block indexing to avoid duplicate
-# content with windsordcdrivingschool.com. At domain switch, replace with:
-# User-agent: *
-# Allow: /
-# Sitemap: https://windsordcdrivingschool.com/sitemap.xml
 User-agent: *
-Disallow: /
+Allow: /
+
+Sitemap: https://windsordcdrivingschool.ca/sitemap.xml

@@ -1,0 +1,2 @@
+# www -> apex (also set as Cloudflare Redirect Rule; Pages _redirects cannot match host, keep rule in dashboard)
+# Old .com -> .ca redirects must be configured where .com DNS is controlled (Hostinger/Cloudflare), see MIGRATION-REDIRECT-MAP.md

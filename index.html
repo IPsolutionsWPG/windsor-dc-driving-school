@@ -10,31 +10,45 @@
 
 <meta name="theme-color" content="#095bf5">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<!-- Security headers (CSP, frame denial, nosniff, permissions) are set in vercel.json; this meta CSP is a fallback if the file is ever hosted without them. Inline script/style require unsafe-inline until they are moved to separate files. -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'; object-src 'none'; upgrade-insecure-requests">
-<meta name="robots" content="noindex, nofollow"><!-- PREVIEW ONLY: remove noindex at domain switch to windsordcdrivingschool.com -->
-<meta property="og:title" content="DC Driving School | Winnipeg">
+<!-- Security headers (CSP, frame denial, nosniff, permissions) are set in vercel.json; this meta CSP is a fallback if the file is ever hosted without them. CSS/JS are external files, so CSP needs no unsafe-inline. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'; object-src 'none'; upgrade-insecure-requests">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta property="og:title" content="Driving Lessons in Winnipeg | Windsor DC Driving School">
+<meta property="og:image" content="https://windsordcdrivingschool.ca/images/training-car-prius.jpg">
+<meta property="og:image:alt" content="Windsor DC Driving School training car with roof sign in Winnipeg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Driving Lessons in Winnipeg | Windsor DC Driving School">
+<meta name="twitter:description" content="Private Class 5 driving lessons in Winnipeg from $80. MPI-certified instructor, pickup all over Winnipeg. Call or text (204) 290-8413.">
+<meta name="twitter:image" content="https://windsordcdrivingschool.ca/images/training-car-prius.jpg">
 <meta property="og:description" content="Learn to drive with confidence. Private driving lessons and road test preparation in Winnipeg, Manitoba.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://windsordcdrivingschool.com/">
+<meta property="og:url" content="https://windsordcdrivingschool.ca/">
 <meta property="og:locale" content="en_CA">
 
-<link rel="canonical" href="https://windsordcdrivingschool.com/">
+<link rel="canonical" href="https://windsordcdrivingschool.ca/">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
 
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23095bf5'/%3E%3Ctext x='4' y='43' font-family='Arial' font-weight='900' font-size='36' fill='white'%3EDC%3C/text%3E%3C/svg%3E">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preload" as="image" href="/images/training-car-prius.webp" type="image/webp" fetchpriority="high">
+<!-- old inline icon removed: <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23095bf5'/%3E%3Ctext x='4' y='43' font-family='Arial' font-weight='900' font-size='36' fill='white'%3EDC%3C/text%3E%3C/svg%3E"> -->
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
+  "@id": "https://windsordcdrivingschool.ca/#business",
   "@type": ["DrivingSchool", "LocalBusiness"],
+  "image": "https://windsordcdrivingschool.ca/images/training-car-prius.jpg",
+  "logo": "https://windsordcdrivingschool.ca/favicon.svg",
+  "founder": {"@type":"Person","name":"Dil","jobTitle":"MPI-certified driving instructor","knowsLanguage":["en","ne","hi","ur"]},
+  "sameAs": ["https://www.google.com/maps/search/?api=1&query=Windsor+DC+Driving+School+Winnipeg&query_place_id=ChIJwU5wyD936lIRwMNQyajI2pU"],
   "name": "Windsor DC Driving School",
   "alternateName": "DC Driving School",
-  "url": "https://windsordcdrivingschool.com/",
+  "url": "https://windsordcdrivingschool.ca/",
   "telephone": "+12042908413",
   "email": "dksubedi7@gmail.com",
   "description": "Private driving lessons, beginner driver training and road test preparation in Winnipeg, Manitoba.",
@@ -89,1757 +103,132 @@
 }
 </script>
 
-<style>
-
-/* ==========================================
-   DC DRIVING SCHOOL
-   GLOBAL STYLES
-========================================== */
-
-:root{
-  --blue:#095bf5;
-  --blue-dark:#0645bf;
-  --navy:#0a1e40;
-  --text:#344761;
-  --muted:#5c6e87;
-  --light:#f4f8fe;
-  --light-blue:#eaf2ff;
-  --border:#dce5f2;
-  --green:#08775b;
-  --white:#ffffff;
-  --shadow:0 12px 40px rgba(12,41,92,.07);
-  --radius:20px;
-}
-
-*{
-  margin:0;
-  padding:0;
-  box-sizing:border-box;
-}
-
-html{
-  scroll-behavior:smooth;
-  scroll-padding-top:85px;
-}
-
-body{
-  font-family:"DM Sans",Arial,sans-serif;
-  background:white;
-  color:var(--navy);
-  line-height:1.6;
-  -webkit-font-smoothing:antialiased;
-  overflow-x:hidden;
-}
-
-body:has(dialog[open]){
-  overflow:hidden;
-}
-
-h1,h2,h3,h4{
-  font-family:"Plus Jakarta Sans",Arial,sans-serif;
-  font-weight:800;
-  line-height:1.15;
-  letter-spacing:-.045em;
-}
-
-h2{
-  font-size:clamp(32px,3.4vw,50px);
-}
-
-h3{
-  font-size:24px;
-}
-
-p{
-  color:var(--text);
-}
-
-a{
-  color:inherit;
-  text-decoration:none;
-}
-
-button,input,textarea,select{
-  font:inherit;
-}
-
-button{
-  cursor:pointer;
-  background:none;
-  border:none;
-  color:inherit;
-}
-
-button,a{
-  -webkit-tap-highlight-color:transparent;
-}
-
-img{
-  max-width:100%;
-  height:auto;
-  display:block;
-}
-
-[hidden]{
-  display:none!important;
-}
-
-:focus-visible{
-  outline:3px solid #65aaff;
-  outline-offset:4px;
-}
-
-::selection{
-  background:#cce0ff;
-  color:#0a1e40;
-}
-
-.container{
-  width:min(88%,1320px);
-  margin:0 auto;
-}
-
-.section{
-  padding:100px 0;
-}
-
-.light-section{
-  background:var(--light);
-}
-
-.section-heading{
-  max-width:750px;
-  text-align:center;
-  margin:0 auto 50px;
-}
-
-.section-heading p{
-  margin-top:16px;
-  font-size:18px;
-  color:var(--muted);
-}
-
-.eyebrow{
-  display:flex;
-  align-items:center;
-  gap:8px;
-  color:var(--blue);
-  font-size:14px;
-  font-weight:800;
-  text-transform:uppercase;
-  letter-spacing:1.8px;
-  margin-bottom:18px;
-}
-
-.icon{
-  width:22px;
-  height:22px;
-  fill:none;
-  stroke:currentColor;
-  stroke-linecap:round;
-  stroke-linejoin:round;
-  stroke-width:1.9;
-  flex-shrink:0;
-}
-
-.btn{
-  display:inline-flex;
-  justify-content:center;
-  align-items:center;
-  gap:10px;
-  padding:16px 28px;
-  min-height:55px;
-  font-size:16px;
-  font-weight:700;
-  line-height:1.25;
-  border-radius:11px;
-  border:1px solid transparent;
-  white-space:nowrap;
-  transition:all .2s ease;
-}
-
-.btn:hover{
-  transform:translateY(-2px);
-}
-
-.btn-blue{
-  background:var(--blue);
-  color:white;
-  box-shadow:0 5px 14px rgba(9,91,245,.18);
-}
-
-.btn-blue:hover{
-  background:var(--blue-dark);
-  box-shadow:0 10px 23px rgba(9,91,245,.24);
-}
-
-.btn-white{
-  background:white;
-  color:var(--navy);
-  border-color:#b9c9df;
-}
-
-.btn-white:hover{
-  background:#edf5ff;
-  border-color:var(--blue);
-  color:var(--blue);
-}
-
-.text-link{
-  color:var(--blue);
-  font-weight:700;
-  text-decoration:underline;
-  text-underline-offset:4px;
-}
-
-.text-link:hover{
-  color:var(--blue-dark);
-}
-
-.skip-link{
-  position:fixed;
-  top:-100px;
-  left:15px;
-  background:white;
-  padding:15px;
-  z-index:100;
-}
-
-.skip-link:focus{
-  top:15px;
-}
-
-/* ==========================================
-   NAVIGATION
-========================================== */
-
-header{
-  position:sticky;
-  top:0;
-  background:rgba(255,255,255,.97);
-  backdrop-filter:blur(16px);
-  z-index:100;
-  border-bottom:1px solid #e8eef7;
-}
-
-.navbar{
-  min-height:83px;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:25px;
-}
-
-.logo{
-  display:inline-flex;
-  align-items:center;
-  gap:10px;
-  line-height:.9;
-  flex-shrink:0;
-}
-
-.logo-dc{
-  color:var(--blue);
-  font-family:Arial,sans-serif;
-  font-weight:1000;
-  font-size:51px;
-  letter-spacing:-5px;
-  font-style:italic;
-  transform:skewX(-5deg);
-  line-height:1;
-}
-
-.logo-name{
-  font-size:17px;
-  font-weight:900;
-  letter-spacing:-.5px;
-  line-height:.95;
-  text-transform:uppercase;
-  font-style:italic;
-  color:var(--navy);
-}
-
-.nav-links{
-  display:flex;
-  align-items:center;
-  gap:32px;
-}
-
-.nav-links a{
-  font-size:15px;
-  font-weight:650;
-  position:relative;
-  white-space:nowrap;
-  padding:12px 0;
-  transition:color .2s;
-}
-
-.nav-links a::after{
-  content:"";
-  position:absolute;
-  left:0;
-  bottom:3px;
-  height:2px;
-  width:100%;
-  background:var(--blue);
-  transform:scaleX(0);
-  transition:transform .2s;
-}
-
-.nav-links a.active,
-.nav-links a:hover{
-  color:var(--blue);
-}
-
-.nav-links a.active::after{
-  transform:scaleX(1);
-}
-
-.nav-actions{
-  display:flex;
-  align-items:center;
-  gap:25px;
-}
-
-.nav-phone{
-  display:flex;
-  align-items:center;
-  gap:8px;
-  font-weight:750;
-  font-size:16px;
-  white-space:nowrap;
-}
-
-.nav-phone:hover{
-  color:var(--blue);
-}
-
-.nav-phone .icon{
-  width:19px;
-  color:var(--blue);
-}
-
-.nav-actions .btn{
-  padding:14px 23px;
-  min-height:47px;
-  font-size:15px;
-}
-
-.menu-button{
-  display:none;
-  padding:9px;
-}
-
-/* ==========================================
-   HERO SECTION
-========================================== */
-
-.hero{
-  position:relative;
-  overflow:hidden;
-  isolation:isolate;
-  background:linear-gradient(105deg,#f6faff 15%,#edf5ff 54%,#d7ebff);
-}
-
-.hero-inner{
-  min-height:clamp(550px,43vw,700px);
-  display:flex;
-  align-items:center;
-  padding:70px 0;
-}
-
-.hero-copy{
-  width:52%;
-  position:relative;
-  z-index:2;
-}
-
-.hero-copy h1{
-  font-size:clamp(47px,5.1vw,80px);
-  letter-spacing:-.065em;
-  line-height:1.09;
-  margin-bottom:25px;
-}
-
-.hero-copy h1 span{
-  color:var(--blue);
-}
-
-.hero-description{
-  font-size:clamp(18px,1.4vw,21px);
-  max-width:490px;
-  color:#344761;
-  line-height:1.65;
-}
-
-.hero-buttons{
-  display:flex;
-  gap:15px;
-  margin-top:32px;
-}
-
-.hero-review{
-  display:inline-flex;
-  align-items:center;
-  gap:12px;
-  margin-top:35px;
-  font-size:15px;
-  font-weight:650;
-}
-
-.hero-review:hover{
-  color:var(--blue);
-}
-
-.google-logo{
-  font-family:Arial,sans-serif;
-  font-size:28px;
-  font-weight:900;
-  background:conic-gradient(
-    from -45deg,
-    #4285f4 0 32%,
-    #34a853 32% 52%,
-    #fbbc05 52% 72%,
-    #ea4335 72% 100%
-  );
-  background-clip:text;
-  -webkit-background-clip:text;
-  color:transparent;
-}
-
-.stars{
-  color:#f8ac17;
-  font-size:21px;
-  letter-spacing:2px;
-  white-space:nowrap;
-}
-
-.review-label{
-  padding-left:13px;
-  border-left:1px solid #bacadd;
-}
-
-.hero-art{
-  width:63%;
-  height:100%;
-  position:absolute;
-  right:-1%;
-  bottom:0;
-  z-index:0;
-  -webkit-mask-image:linear-gradient(to right,transparent,#000 22%);
-  mask-image:linear-gradient(to right,transparent,#000 22%);
-}
-
-.hero-art svg{
-  width:100%;
-  height:100%;
-  display:block;
-}
-
-.hero-art img{
-  width:100%;
-  height:100%;
-  object-fit:cover;
-  display:block;
-}
-
-/* ==========================================
-   BENEFITS
-========================================== */
-
-.benefits{
-  background:white;
-  border-bottom:1px solid var(--border);
-}
-
-.benefits-grid{
-  display:grid;
-  grid-template-columns:repeat(4,minmax(0,1fr));
-  gap:24px;
-  padding:43px 0;
-}
-
-.benefit{
-  display:flex;
-  align-items:center;
-  gap:16px;
-}
-
-.benefit:not(:first-child){
-  border-left:1px solid var(--border);
-  padding-left:25px;
-}
-
-.feature-icon{
-  width:60px;
-  height:60px;
-  display:grid;
-  place-items:center;
-  flex-shrink:0;
-  border-radius:50%;
-  color:var(--blue);
-  background:#edf4ff;
-}
-
-.feature-icon .icon{
-  width:30px;
-  height:30px;
-}
-
-.benefit strong{
-  display:block;
-  font-size:17px;
-  letter-spacing:-.35px;
-}
-
-.benefit small{
-  display:block;
-  margin-top:4px;
-  color:var(--muted);
-  font-size:14px;
-}
-
-/* ==========================================
-   PRICING
-========================================== */
-
-.pricing-grid{
-  display:grid;
-  grid-template-columns:repeat(3,minmax(0,1fr));
-  gap:25px;
-}
-
-.price-card{
-  display:flex;
-  flex-direction:column;
-  position:relative;
-  background:white;
-  padding:34px;
-  border:1px solid var(--border);
-  border-radius:var(--radius);
-  box-shadow:var(--shadow);
-  transition:transform .25s,box-shadow .25s;
-}
-
-.price-card:hover{
-  transform:translateY(-5px);
-  box-shadow:0 18px 48px rgba(12,41,92,.12);
-}
-
-.price-card.featured{
-  border:2px solid #92baff;
-}
-
-.card-icon{
-  width:52px;
-  height:52px;
-  border-radius:14px;
-  display:grid;
-  place-items:center;
-  background:var(--light-blue);
-  color:var(--blue);
-  margin-bottom:23px;
-}
-
-.card-icon .icon{
-  width:27px;
-  height:27px;
-}
-
-.price-card h3{
-  margin-bottom:13px;
-  font-size:26px;
-}
-
-.price-card>p{
-  color:var(--muted);
-  font-size:16px;
-  line-height:1.65;
-}
-
-.price-card>.btn{
-  width:100%;
-  margin-top:auto;
-}
-
-.rates{
-  margin:22px 0 32px;
-}
-
-.rate{
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  width:100%;
-  gap:12px;
-  padding:19px 0;
-  border-bottom:1px solid var(--border);
-  font-weight:600;
-  font-size:16px;
-  text-align:left;
-  transition:color .2s;
-}
-
-.rate:hover{
-  color:var(--blue);
-}
-
-.rate strong{
-  font-size:23px;
-  font-weight:800;
-  letter-spacing:-.7px;
-}
-
-.rate small{
-  display:block;
-  margin-top:2px;
-  font-size:14px;
-  color:var(--muted);
-  font-weight:400;
-}
-
-.duration-switch{
-  display:flex;
-  background:#edf3fd;
-  padding:5px;
-  border-radius:11px;
-  gap:5px;
-  margin-top:23px;
-}
-
-.duration-switch button{
-  flex:1;
-  border-radius:8px;
-  padding:11px;
-  font-size:15px;
-  font-weight:700;
-  transition:all .2s;
-}
-
-.duration-switch button.selected{
-  background:white;
-  color:var(--blue);
-  box-shadow:0 2px 7px rgba(21,52,100,.1);
-}
-
-.package-rates{
-  margin-top:10px;
-}
-
-.package-rates .rate{
-  padding:13px 0;
-}
-
-.pricing-help{
-  margin-top:34px;
-  text-align:center;
-  font-size:17px;
-}
-
-/* ==========================================
-   ABOUT
-========================================== */
-
-.about-grid{
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  align-items:center;
-  gap:75px;
-}
-
-.about-image{
-  position:relative;
-  border-radius:24px;
-  overflow:hidden;
-  background:linear-gradient(140deg,#dcecff,#f2f7ff);
-  min-height:460px;
-  display:grid;
-  place-items:center;
-}
-
-.about-image>img{
-  position:absolute;
-  inset:0;
-  width:100%;
-  height:100%;
-  object-fit:cover;
-  object-position:center;
-}
-
-.about-fallback{
-  text-align:center;
-  padding:40px;
-}
-
-.about-fallback .logo-dc{
-  font-size:115px;
-}
-
-.about-copy p{
-  margin:22px 0;
-  font-size:17px;
-  color:var(--muted);
-  line-height:1.75;
-}
-
-.check-list{
-  list-style:none;
-  margin:28px 0 35px;
-}
-
-.check-list li{
-  display:flex;
-  gap:13px;
-  align-items:flex-start;
-  font-size:16px;
-  margin-bottom:16px;
-  font-weight:550;
-}
-
-.check-list li::before{
-  content:"✓";
-  display:grid;
-  place-items:center;
-  background:#e8f2ff;
-  color:var(--blue);
-  width:26px;
-  height:26px;
-  border-radius:50%;
-  flex-shrink:0;
-  font-weight:900;
-}
-
-/* ==========================================
-   SERVICES
-========================================== */
-
-.services-grid{
-  display:grid;
-  grid-template-columns:repeat(3,minmax(0,1fr));
-  gap:24px;
-}
-
-.service{
-  padding:32px;
-  border-radius:18px;
-  background:white;
-  border:1px solid var(--border);
-  transition:all .2s;
-}
-
-.service:hover{
-  transform:translateY(-4px);
-  box-shadow:var(--shadow);
-}
-
-.service h3{
-  font-size:22px;
-  margin:18px 0 12px;
-}
-
-.service p{
-  color:var(--muted);
-  line-height:1.75;
-}
-
-.service .icon{
-  color:var(--blue);
-  width:34px;
-  height:34px;
-}
-
-/* ==========================================
-   HOW IT WORKS
-========================================== */
-
-.steps{
-  display:grid;
-  grid-template-columns:repeat(3,minmax(0,1fr));
-  gap:45px;
-}
-
-.step-number{
-  width:49px;
-  height:49px;
-  display:grid;
-  place-items:center;
-  border-radius:15px;
-  background:var(--blue);
-  color:white;
-  font-size:21px;
-  font-weight:800;
-  margin-bottom:22px;
-}
-
-.step h3{
-  margin-bottom:12px;
-}
-
-.step p{
-  color:var(--muted);
-  font-size:17px;
-  line-height:1.75;
-}
-
-/* ==========================================
-   REVIEWS
-========================================== */
-
-.review-heading{
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  gap:25px;
-  margin-bottom:42px;
-}
-
-.review-grid{
-  display:grid;
-  grid-template-columns:repeat(3,minmax(0,1fr));
-  gap:24px;
-}
-
-.review-card{
-  display:flex;
-  flex-direction:column;
-  background:white;
-  border:1px solid var(--border);
-  border-radius:20px;
-  padding:32px;
-  box-shadow:var(--shadow);
-}
-
-.review-card p{
-  margin:20px 0 28px;
-  font-size:17px;
-  line-height:1.75;
-}
-
-.reviewer{
-  display:flex;
-  align-items:center;
-  gap:13px;
-  margin-top:auto;
-}
-
-.avatar{
-  width:46px;
-  height:46px;
-  display:grid;
-  place-items:center;
-  border-radius:50%;
-  color:var(--blue);
-  background:#eaf2ff;
-  font-weight:800;
-  flex-shrink:0;
-}
-
-.reviewer small{
-  display:block;
-  font-size:14px;
-  color:var(--muted);
-}
-
-/* ==========================================
-   FAQ
-========================================== */
-
-.faq-layout{
-  display:grid;
-  grid-template-columns:1fr 1.55fr;
-  gap:75px;
-}
-
-.faq-copy p{
-  margin-top:22px;
-}
-
-details{
-  border-bottom:1px solid var(--border);
-}
-
-details:first-child{
-  border-top:1px solid var(--border);
-}
-
-summary{
-  padding:24px 0;
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  gap:20px;
-  cursor:pointer;
-  font-size:18px;
-  font-weight:700;
-  line-height:1.45;
-  list-style:none;
-}
-
-summary:hover{
-  color:var(--blue);
-}
-
-summary::-webkit-details-marker{
-  display:none;
-}
-
-summary::after{
-  content:"+";
-  font-size:26px;
-  font-weight:400;
-  color:var(--blue);
-}
-
-details[open] summary::after{
-  content:"−";
-}
-
-details p{
-  padding:0 28px 24px 0;
-  font-size:16px;
-  line-height:1.75;
-  color:var(--muted);
-}
-
-details a{
-  color:var(--blue);
-  text-decoration:underline;
-  text-underline-offset:3px;
-}
-
-/* ==========================================
-   CONTACT
-========================================== */
-
-.contact{
-  padding:80px 0;
-  background:linear-gradient(120deg,#095bf5,#063fae);
-  color:white;
-}
-
-.contact-inner{
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  gap:32px;
-}
-
-.contact p{
-  color:#dfebff;
-  margin-top:14px;
-  font-size:18px;
-}
-
-.contact-buttons{
-  display:flex;
-  align-items:center;
-  gap:14px;
-}
-
-.btn-outline{
-  background:transparent;
-  color:white;
-  border-color:#b7d3ff;
-}
-
-.btn-outline:hover{
-  background:#ffffff20;
-}
-
-/* ==========================================
-   FOOTER
-========================================== */
-
-footer{
-  background:white;
-  padding:70px 0 28px;
-}
-
-.footer-grid{
-  display:grid;
-  grid-template-columns:1.4fr 1fr 1fr 1.15fr;
-  gap:35px;
-}
-
-.footer-grid h3{
-  font-size:17px;
-  margin-bottom:20px;
-  letter-spacing:-.3px;
-}
-
-.footer-grid p{
-  color:var(--muted);
-  margin-top:18px;
-  max-width:245px;
-}
-
-.footer-column a{
-  display:block;
-  margin-bottom:12px;
-  color:var(--muted);
-  font-size:16px;
-  overflow-wrap:anywhere;
-}
-
-.footer-column a:hover{
-  color:var(--blue);
-}
-
-.footer-bottom{
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  gap:20px;
-  flex-wrap:wrap;
-  margin-top:50px;
-  border-top:1px solid var(--border);
-  padding-top:25px;
-  color:var(--muted);
-  font-size:14px;
-}
-
-.footer-bottom button{
-  text-decoration:underline;
-  text-underline-offset:3px;
-  margin-right:15px;
-}
-
-/* ==========================================
-   BOOKING WINDOW
-========================================== */
-
-dialog{
-  width:min(94vw,540px);
-  max-height:92dvh;
-  border:none;
-  border-radius:23px;
-  background:white;
-  color:var(--navy);
-  margin:auto;
-  padding:34px;
-  box-shadow:0 30px 100px #071d4940;
-  overscroll-behavior:contain;
-}
-
-dialog::backdrop{
-  background:#07162d99;
-  backdrop-filter:blur(5px);
-}
-
-.dialog-top{
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:15px;
-  margin-bottom:15px;
-}
-
-dialog h2{
-  font-size:29px;
-}
-
-dialog p{
-  color:var(--muted);
-  font-size:16px;
-}
-
-.close{
-  display:grid;
-  place-items:center;
-  background:#eef3fb;
-  border-radius:50%;
-  width:40px;
-  height:40px;
-  font-size:25px;
-  flex-shrink:0;
-}
-
-.close:hover{
-  background:#dceaff;
-}
-
-.field{
-  display:block;
-  margin:18px 0;
-  font-size:15px;
-  font-weight:650;
-}
-
-.field input,
-.field select,
-.field textarea{
-  width:100%;
-  display:block;
-  min-width:0;
-  background:white;
-  border:1px solid #cbd7e8;
-  border-radius:10px;
-  padding:13px 14px;
-  margin-top:7px;
-  color:var(--navy);
-  font-size:16px;
-  font-weight:400;
-}
-
-.field input:focus,
-.field select:focus,
-.field textarea:focus{
-  border-color:var(--blue);
-  outline:3px solid #095bf51a;
-}
-
-.date-row{
-  display:grid;
-  grid-template-columns:1.15fr 1fr;
-  gap:12px;
-}
-
-.date-row .field{
-  min-width:0;
-  margin:0;
-}
-
-.field-note{
-  color:var(--muted);
-  font-size:14px;
-  margin-top:9px;
-}
-
-.full-btn{
-  width:100%;
-  margin-top:12px;
-}
-
-.booking-total{
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:15px;
-  background:#edf4ff;
-  border-radius:12px;
-  padding:17px;
-  margin:18px 0;
-}
-
-.booking-total strong{
-  color:var(--blue);
-  font-size:25px;
-}
-
-.message-box{
-  background:#f1f6fd;
-  padding:19px;
-  border-radius:13px;
-  margin:18px 0;
-  white-space:pre-wrap;
-  overflow-wrap:anywhere;
-  line-height:1.75;
-}
-
-.send-buttons{
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:12px;
-  margin:22px 0;
-}
-
-.send-buttons .btn{
-  padding:14px 10px;
-}
-
-.booking-links{
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  flex-wrap:wrap;
-  gap:14px;
-  font-size:15px;
-}
-
-#copyStatus{
-  color:var(--green);
-  margin-top:14px;
-  font-size:14px;
-}
-
-#legalDialog h3{
-  font-size:20px;
-  margin:24px 0 10px;
-}
-
-.mobile-actions{
-  display:none;
-}
-
-/* ==========================================
-   RESPONSIVE DESIGN
-========================================== */
-
-@media(max-width:1200px){
-
-  .container{
-    width:91%;
-  }
-
-  .nav-links{
-    gap:20px;
-  }
-
-  .nav-phone span{
-    display:none;
-  }
-
-  .benefits-grid{
-    gap:15px;
-  }
-
-  .benefit:not(:first-child){
-    padding-left:16px;
-  }
-
-  .benefit strong{
-    font-size:16px;
-  }
-
-  .feature-icon{
-    width:51px;
-    height:51px;
-  }
-
-  .price-card{
-    padding:26px;
-  }
-}
-
-@media(max-width:960px){
-
-  .navbar{
-    min-height:73px;
-  }
-
-  .nav-links{
-    display:none;
-    position:absolute;
-    top:100%;
-    left:0;
-    right:0;
-    background:white;
-    padding:16px 5% 25px;
-    box-shadow:0 20px 24px #12335a18;
-  }
-
-  .nav-links.open{
-    display:grid;
-    gap:3px;
-  }
-
-  .nav-links a{
-    padding:14px 0;
-    border-bottom:1px solid #edf1f8;
-  }
-
-  .nav-links a::after{
-    display:none;
-  }
-
-  .menu-button{
-    display:block;
-  }
-
-  .nav-actions{
-    gap:15px;
-  }
-
-  .hero-copy{
-    width:55%;
-  }
-
-  .hero-copy h1{
-    font-size:5.5vw;
-  }
-
-  .hero-inner{
-    min-height:480px;
-  }
-
-  .hero-buttons .btn{
-    padding:14px 18px;
-  }
-
-  .benefits-grid{
-    grid-template-columns:1fr 1fr;
-    gap:27px;
-  }
-
-  .benefit:not(:first-child){
-    padding-left:0;
-    border-left:none;
-  }
-
-  .pricing-grid{
-    grid-template-columns:1fr 1fr;
-  }
-
-  .price-card.featured{
-    grid-row:1/3;
-    grid-column:2;
-  }
-
-  .about-grid{
-    gap:35px;
-  }
-
-  .services-grid{
-    grid-template-columns:1fr 1fr;
-  }
-
-  .review-grid{
-    grid-template-columns:1fr;
-  }
-
-  .faq-layout{
-    grid-template-columns:1fr;
-    gap:35px;
-  }
-
-  .contact-inner{
-    flex-direction:column;
-    align-items:flex-start;
-  }
-
-  .footer-grid{
-    grid-template-columns:1fr 1fr;
-  }
-}
-
-@media(max-width:720px){
-
-  body{
-    padding-bottom:75px;
-  }
-
-  .container{
-    width:89%;
-  }
-
-  .section{
-    padding:65px 0;
-  }
-
-  .section-heading{
-    margin-bottom:34px;
-  }
-
-  .section-heading p{
-    font-size:16px;
-  }
-
-  .navbar{
-    gap:10px;
-    min-height:68px;
-  }
-
-  .logo-dc{
-    font-size:40px;
-  }
-
-  .logo-name{
-    font-size:13px;
-  }
-
-  .nav-phone{
-    display:none;
-  }
-
-  .nav-actions{
-    gap:5px;
-  }
-
-  .nav-actions .btn{
-    padding:12px 14px;
-    font-size:14px;
-    min-height:42px;
-  }
-
-  .hero{
-    display:flex;
-    flex-direction:column;
-  }
-
-  .hero-inner{
-    display:block;
-    min-height:auto;
-    padding:46px 0 8px;
-  }
-
-  .hero-copy{
-    width:100%;
-    text-align:center;
-  }
-
-  .hero-copy h1{
-    font-size:clamp(36px,10.2vw,61px);
-    margin-bottom:21px;
-  }
-
-  .hero-description{
-    margin:auto;
-    font-size:17px;
-    line-height:1.6;
-  }
-
-  .eyebrow{
-    justify-content:center;
-    font-size:12px;
-  }
-
-  .hero-buttons{
-    justify-content:center;
-    margin-top:26px;
-    gap:10px;
-  }
-
-  .hero-buttons .btn{
-    padding:14px 18px;
-    font-size:15px;
-    min-height:49px;
-  }
-
-  .hero-review{
-    margin-top:24px;
-    gap:9px;
-    font-size:14px;
-  }
-
-  .hero-review .stars{
-    font-size:18px;
-  }
-
-  .hero-art{
-    position:relative;
-    right:auto;
-    bottom:auto;
-    width:100%;
-    height:auto;
-    margin-top:-8px;
-    -webkit-mask-image:linear-gradient(to bottom,transparent,#000 27%);
-    mask-image:linear-gradient(to bottom,transparent,#000 27%);
-  }
-
-  .hero-art svg{
-    height:auto;
-  }
-
-  .benefits-grid{
-    padding:32px 0;
-    gap:26px 12px;
-  }
-
-  .benefit{
-    flex-direction:column;
-    text-align:center;
-    gap:10px;
-  }
-
-  .benefit strong{
-    font-size:15px;
-  }
-
-  .benefit small{
-    font-size:13px;
-  }
-
-  .pricing-grid,
-  .about-grid,
-  .services-grid,
-  .steps{
-    grid-template-columns:1fr;
-  }
-
-  .price-card.featured{
-    grid-column:auto;
-    grid-row:auto;
-  }
-
-  .price-card{
-    padding:27px;
-  }
-
-  .about-image{
-    min-height:0;
-    aspect-ratio:1.4;
-  }
-
-  .about-copy .eyebrow,
-  .faq-copy .eyebrow{
-    justify-content:flex-start;
-  }
-
-  .steps{
-    gap:35px;
-  }
-
-  .review-heading{
-    flex-direction:column;
-    align-items:flex-start;
-    gap:15px;
-  }
-
-  .review-card{
-    padding:26px;
-  }
-
-  .contact{
-    padding:58px 0;
-  }
-
-  .contact-buttons{
-    flex-wrap:wrap;
-  }
-
-  .contact-buttons .btn{
-    padding:14px 17px;
-    font-size:15px;
-  }
-
-  .footer-grid{
-    gap:34px 18px;
-  }
-
-  .footer-grid>div:first-child,
-  .footer-grid>div:last-child{
-    grid-column:1/-1;
-  }
-
-  .footer-column a{
-    font-size:14px;
-  }
-
-  dialog{
-    padding:24px;
-  }
-
-  .mobile-actions{
-    position:fixed;
-    display:grid;
-    grid-template-columns:1fr 1.6fr;
-    gap:10px;
-    bottom:0;
-    left:0;
-    right:0;
-    padding:11px 5%;
-    padding-bottom:max(11px,env(safe-area-inset-bottom));
-    background:white;
-    border-top:1px solid var(--border);
-    box-shadow:0 -5px 20px #1237630c;
-    z-index:90;
-  }
-
-  .mobile-actions .btn{
-    min-height:48px;
-    padding:12px;
-    font-size:15px;
-  }
-}
-
-@media(max-width:370px){
-
-  .logo-name{
-    font-size:11px;
-  }
-
-  .logo-dc{
-    font-size:34px;
-  }
-
-  .nav-actions .btn{
-    font-size:13px;
-    padding:10px;
-  }
-
-  .hero-buttons .btn{
-    padding:13px 12px;
-    font-size:14px;
-  }
-
-  .hero-buttons svg{
-    display:none;
-  }
-
-  .hero-review{
-    font-size:13px;
-  }
-
-  .send-buttons{
-    grid-template-columns:1fr;
-  }
-}
-
-
-/* ==========================================
-   MOBILE-FIRST PASS (2026-12-17)
-   Most visitors are on phones: left-aligned
-   single column, 48px+ targets, price/proof/CTA
-   in the first screen, full-screen booking sheet.
-========================================== */
-
-.hero-facts{
-  margin-top:22px;
-  font-size:15px;
-  font-weight:650;
-  color:#344761;
-}
-
-@media(max-width:720px){
-
-  body{
-    font-size:16px;
-    padding-bottom:calc(82px + env(safe-area-inset-bottom));
-    overflow-x:clip;
-  }
-
-  .container{width:auto;margin:0 20px}
-  .section{padding:52px 0}
-  .section-heading{text-align:left;margin-bottom:28px}
-  .section-heading h2{font-size:32px}
-  .eyebrow{justify-content:flex-start;font-size:13px;letter-spacing:1.4px}
-
-  /* Header: one line, thumb targets */
-  .navbar{min-height:64px;gap:8px}
-  .logo-dc{font-size:36px}
-  .logo-name{font-size:12px;white-space:nowrap}
-  .nav-actions{gap:8px}
-  .nav-actions .btn{min-height:48px;padding:12px 16px;font-size:15px}
-  .menu-button{display:grid;place-items:center;width:48px;height:48px;padding:0}
-  .nav-links{padding:8px 20px calc(16px + env(safe-area-inset-bottom))}
-  .nav-links a{display:flex;align-items:center;min-height:52px;padding:10px 0;font-size:17px;white-space:nowrap}
-
-  /* Hero: price, proof and CTA in first screen */
-  .hero-inner{padding:30px 0 4px}
-  .hero-copy{text-align:left}
-  .hero-copy h1{font-size:clamp(38px,10.5vw,46px);margin-bottom:16px}
-  .hero-description{margin:0;font-size:17px;line-height:1.55}
-  .hero-buttons{flex-direction:column;gap:10px;margin-top:22px}
-  .hero-buttons .btn{width:100%;min-height:54px;font-size:17px;padding:14px}
-  .hero-facts{margin-top:18px;font-size:15px;line-height:1.5}
-  .hero-review{margin-top:14px;min-height:48px;align-items:center;font-size:15px;flex-wrap:wrap}
-  .hero-art{max-height:185px;overflow:hidden;margin-top:6px}
-  .hero-art svg{width:100%;height:auto}
-  .hero-art img{width:100%;height:100%;object-fit:cover;border-radius:20px;display:block}
-
-  /* Benefits: left-aligned 2-up */
-  .benefits-grid{padding:26px 0;gap:22px 14px}
-  .benefit{flex-direction:row;text-align:left;align-items:flex-start;gap:11px}
-  .feature-icon{width:46px;height:46px}
-  .feature-icon .icon{width:24px;height:24px}
-  .benefit strong{font-size:15px;line-height:1.3}
-  .benefit small{font-size:14px;line-height:1.4}
-
-  /* Pricing: scannable cards, big rows */
-  .price-card{padding:22px 20px}
-  .price-card h3{font-size:23px}
-  .rate{min-height:58px;padding:14px 0;font-size:16px}
-  .rate strong{font-size:24px;white-space:nowrap}
-  .duration-switch button{min-height:48px;font-size:16px}
-  .price-card>.btn{width:100%;min-height:54px;font-size:16px}
-  .pricing-help{text-align:left;font-size:16px;line-height:1.65}
-  .pricing-help .text-link{display:inline-block;padding:6px 0}
-
-  .about-image{aspect-ratio:4/3}
-  .about-copy p{font-size:16px;line-height:1.65}
-  .about-copy .btn{width:100%;min-height:54px}
-  .check-list li{font-size:16px}
-
-  .service,.review-card{padding:22px 20px}
-  .steps{gap:28px}
-  .step p,.service p,.review-card p{font-size:16px;line-height:1.65}
-  .review-heading{gap:10px}
-  .review-heading .text-link{display:inline-flex;align-items:center;min-height:48px}
-
-  summary{min-height:58px;padding:16px 0;font-size:17px}
-  details p{font-size:16px;padding-right:8px}
-  details p a{display:inline-block;padding:4px 0}
-
-  .contact{padding:52px 0}
-  .contact-buttons{flex-direction:column;align-items:stretch;width:100%}
-  .contact-buttons .btn{width:100%;min-height:54px;font-size:16px}
-
-  footer{padding:48px 0 24px}
-  .footer-column a{display:flex;align-items:center;min-height:46px;margin-bottom:2px;font-size:16px}
-  .footer-bottom button{min-height:46px;padding:8px 12px 8px 0;font-size:15px}
-
-  /* Booking: full-screen sheet, one-thumb */
-  dialog{
-    width:100vw;max-width:100vw;
-    height:100dvh;max-height:100dvh;
-    margin:0;border-radius:0;
-    padding:20px 20px calc(24px + env(safe-area-inset-bottom));
-    overflow-y:auto;
-  }
-  dialog h2{font-size:26px}
-  .close{width:48px;height:48px;flex-shrink:0}
-  .field{margin:16px 0;font-size:16px}
-  .field input,.field select,.field textarea{
-    min-height:54px;padding:14px;font-size:16px;border-radius:12px;
-  }
-  .date-row{grid-template-columns:1fr;gap:0}
-  .date-row .field{margin:16px 0}
-  .full-btn{min-height:56px;font-size:17px;margin-top:18px}
-  .send-buttons{grid-template-columns:1fr;gap:10px}
-  .send-buttons .btn{min-height:56px;font-size:16px}
-  .booking-links .text-link{display:inline-flex;align-items:center;min-height:48px}
-
-  /* Sticky Call / Text / Book bar */
-  .mobile-actions{
-    grid-template-columns:1fr 1fr 1.5fr;
-    gap:8px;padding:10px 12px;
-    padding-bottom:calc(10px + env(safe-area-inset-bottom));
-  }
-  .mobile-actions .btn{min-height:54px;padding:12px 6px;font-size:16px}
-  .mobile-actions .icon{width:19px;height:19px}
-}
-
-@media(max-width:370px){
-  .container{margin:0 16px}
-  .nav-actions .btn{padding:12px 12px;font-size:14px}
-  .hero-copy h1{font-size:36px}
-  .benefits-grid{grid-template-columns:1fr}
-  .mobile-actions .btn{font-size:15px}
-  .mobile-actions svg{display:none}
-}
-
-@media(prefers-reduced-motion:reduce){
-
-  *{
-    scroll-behavior:auto!important;
-    transition:none!important;
-    animation:none!important;
-  }
-}
-
-
-/* About instructor + gallery (2026-12-17) */
-.about-image{width:min(220px,60vw);aspect-ratio:1/1;min-height:0;margin:0 auto;border-radius:50%;overflow:hidden}
-.about-image>img{width:100%;height:100%;object-fit:cover;object-position:center 20%;border-radius:50%}
-@media(min-width:760px){.about-image{width:260px}}
-.lang-label{font-weight:700;margin:24px 0 10px}
-.lang-chips{display:flex;flex-wrap:wrap;gap:10px;list-style:none;margin:0 0 26px;padding:0}
-.lang-chips li{border:2px solid var(--blue,#095bf5);color:var(--blue,#095bf5);border-radius:999px;padding:10px 18px;font-weight:700;font-size:16px;min-height:48px;display:inline-flex;align-items:center}
-.gallery-grid{display:grid;grid-template-columns:1fr;gap:18px}
-.gallery-grid figure{margin:0;border-radius:20px;overflow:hidden;background:#eef4ff}
-.gallery-grid img{width:100%;height:auto;display:block;aspect-ratio:4/3;object-fit:cover}
-.gallery-grid figcaption{padding:14px 16px;font-size:15px;color:var(--muted);line-height:1.5}
-@media(min-width:760px){.gallery-grid{grid-template-columns:repeat(3,1fr)}}
-a.rate{text-decoration:none;color:inherit}
-</style>
+<link rel="stylesheet" href="/assets/css/styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "@id": "https://windsordcdrivingschool.ca/#website",
+  "url": "https://windsordcdrivingschool.ca/",
+  "name": "Windsor DC Driving School",
+  "inLanguage": "en-CA",
+  "publisher": {
+    "@id": "https://windsordcdrivingschool.ca/#business"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Where do you offer driving lessons?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We offer driving lessons throughout Winnipeg. We can pick you up at your address or arrange to meet near your designated road test location."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much do driving lessons cost in Winnipeg?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Our 90-minute driving lesson costs $80, while a two-hour lesson costs $110. Multi-lesson packages start at $390. You can compare all available options in our pricing section."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which lesson should I start with?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A 90-minute lesson is a good starting point for beginners. A two-hour lesson gives you more time to practise several skills. Regular packages are available if you want additional experience."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I use your car for my road test?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Choose a 45-minute practice session and test car for $110 or a one-hour practice session and test car for $120. Send your road test date, time and location so we can check availability."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you offer refresher driving lessons?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. We can help drivers returning after a break or anyone who wants to improve specific driving skills."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you offer lessons for nervous beginners?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Tell us what makes you nervous and we can work through those situations gradually, starting with the driving skills you feel comfortable practising."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I confirm a booking?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Send your request through text or email, or call us at (204) 290-8413. Your instructor will confirm your appointment and pickup location."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I book my MPI road test?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "You can book your road test directly through Manitoba Public Insurance . Contact us separately if you require a training vehicle."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where can I study for my knowledge test?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Read the Manitoba Driver's Handbook and practise with MPI driving quizzes ."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What languages do you teach in?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Lessons are available in Nepali, Hindi, English and Urdu with an MPI-certified instructor. We teach Class 5 only, and lessons are for everyone, including newcomers to Canada."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I pay, and are you open on holidays?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pay by cash or e-transfer. Yes, we are open all holidays, and pickup is available all over Winnipeg."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What if I didn't pass my road test three times?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "MPI requires 5 hours of in-car training before you can test again, and we offer that training here. Lessons are patient and judgment-free, focused on what the examiner flagged. Call or text (204) 290-8413 for the current price and availability."
+      }
+    }
+  ]
+}
+</script>
 </head>
 
 <body>
+<a class="skip-link" href="#main">Skip to main content</a>
 
 <!-- SVG ICON LIBRARY -->
 
-<svg xmlns="http://www.w3.org/2000/svg"
-style="position:absolute;width:0;height:0;overflow:hidden"
+<svg class="svg-sprite" xmlns="http://www.w3.org/2000/svg"
 aria-hidden="true">
 
 <symbol id="phoneIcon" viewBox="0 0 24 24">
@@ -1896,8 +285,6 @@ aria-hidden="true">
 
 </svg>
 
-<a class="skip-link" href="#main">Skip to content</a>
-
 <!-- NAVIGATION -->
 
 <header>
@@ -1952,7 +339,7 @@ aria-controls="navigation">
 Winnipeg, Manitoba
 </div>
 
-<h1>Learn to drive<br>with <span>confidence.</span></h1>
+<h1>Driving lessons in Winnipeg.<br>Learn with <span>confidence.</span></h1>
 
 <p class="hero-description">
 Patient, one-on-one Class 5 lessons in Winnipeg with an MPI-certified
@@ -1975,7 +362,7 @@ View pricing
 
 <p class="hero-facts">Open all holidays · Cash or e-transfer · Nepali, Hindi, English &amp; Urdu</p>
 
-<a class="hero-review" href="#reviews">
+<a class="hero-review" href="https://www.google.com/maps/search/?api=1&query=Windsor+DC+Driving+School+Winnipeg&query_place_id=ChIJwU5wyD936lIRwMNQyajI2pU" target="_blank" rel="noopener noreferrer" aria-label="Rated 5.0 stars from 903 Google reviews — read reviews on Google">
 <span class="google-logo">G</span>
 <span class="stars" aria-hidden="true">★★★★★</span>
 <span class="review-label">5.0 stars from 903 Google reviews</span>
@@ -1987,7 +374,7 @@ View pricing
 <!-- BUILT-IN WINNIPEG CAR ILLUSTRATION -->
 
 <div class="hero-art">
-<img src="images/training-car-prius.jpg" alt="Windsor DC Driving School training car with roof sign in Winnipeg" width="1024" height="576" fetchpriority="high" decoding="async">
+<picture><source srcset="/images/training-car-prius.webp" type="image/webp"><img src="/images/training-car-prius.jpg" alt="Windsor DC Driving School training car with roof sign in Winnipeg" width="1024" height="576" fetchpriority="high" decoding="async"></picture>
 </div>
 
 </section>
@@ -2201,7 +588,7 @@ that training here — patient, judgment-free lessons focused on
 exactly what the examiner flagged, so you go back ready.
 </p>
 
-<a class="btn btn-blue" href="sms:+12042908413?&body=Hi%2C%20I%27d%20like%20to%20book%20driving%20lessons%20with%20Windsor%20DC.%0APlan%3A%20MPI%205-hour%20training%0AName%3A%20%0APickup%20area%3A%20%0APreferred%20day/time%3A%20">
+<a class="btn btn-blue" href="sms:+12042908413?&body=Hi%2C%20I%27d%20like%20to%20book%20driving%20lessons%20with%20Windsor%20DC.%0APlan%3A%20MPI%205-hour%20training%0AName%3A%20%0APickup%20area%3A%20%0APreferred%20day/time%3A%20" data-keep-sms="1">
 Text to book
 </a>
 
@@ -2225,9 +612,9 @@ Pay by cash or e-transfer. Need help choosing? Call us.
 <div class="container about-grid">
 
 <div class="about-image">
-<img src="images/instructor.jpg"
+<picture><source srcset="/images/instructor.webp" type="image/webp"><img src="/images/instructor.jpg"
 alt="Dil, MPI-certified instructor at Windsor DC Driving School in Winnipeg"
-width="800" height="1091" loading="lazy" decoding="async">
+width="800" height="1091" loading="lazy" decoding="async"></picture>
 </div>
 
 <div class="about-copy">
@@ -2282,23 +669,23 @@ Book a lesson
 <div class="gallery-grid">
 
 <figure>
-<img src="images/training-car-prius.jpg"
+<img src="/images/training-car-prius.jpg"
 alt="Windsor DC Driving School white Toyota Prius training car with roof sign in Winnipeg"
 width="1024" height="576" loading="lazy" decoding="async">
 <figcaption>Our white Prius training car, with the Windsor DC roof sign.</figcaption>
 </figure>
 
 <figure>
-<img src="images/training-car-civic.jpg"
+<picture><source srcset="/images/training-car-civic.webp" type="image/webp"><img src="/images/training-car-civic.jpg"
 alt="Windsor DC Driving School white Honda Civic training car with roof sign"
-width="1000" height="750" loading="lazy" decoding="async">
+width="1000" height="750" loading="lazy" decoding="async"></picture>
 <figcaption>Training car with dual brakes and dual mirror.</figcaption>
 </figure>
 
 <figure>
-<img src="images/lesson-whiteboard.jpg"
+<picture><source srcset="/images/lesson-whiteboard.webp" type="image/webp"><img src="/images/lesson-whiteboard.jpg"
 alt="Instructor explaining an intersection on a whiteboard with toy cars during a lesson"
-width="700" height="935" loading="lazy" decoding="async">
+width="700" height="935" loading="lazy" decoding="async"></picture>
 <figcaption>Working through intersections on the whiteboard before driving them.</figcaption>
 </figure>
 
@@ -2710,6 +1097,12 @@ for the current price and availability.
 </div>
 </section>
 
+<section class="section light-section" id="service-areas"><div class="container">
+<div class="eyebrow">Service areas</div><h2>Pickup all over Winnipeg.</h2>
+<p>We are a service-area driving school — lessons meet around the city, with pickup available across Winnipeg, including south Winnipeg neighbourhoods such as St. Vital, Fort Richmond, Waverley West, Bridgwater, South Pointe, Fort Garry, Linden Woods and Whyte Ridge, and near the University of Manitoba. Tell us your pickup area when you text to book.</p>
+<p><a class="text-link" href="/service-areas/">More about pickup and service areas</a></p>
+</div></section>
+
 <!-- CONTACT -->
 
 <section class="contact" id="contact">
@@ -2735,6 +1128,11 @@ href="sms:+12042908413?&body=Hi%2C%20I%27d%20like%20to%20book%20driving%20lesson
 Text us
 
 </a>
+
+<a class="btn btn-outline" href="mailto:dksubedi7@gmail.com?subject=Driving%20lesson%20booking%20request&body=Hi%2C%20I%27d%20like%20to%20book%20driving%20lessons%20with%20Windsor%20DC.%0APlan%3A%20%0AName%3A%20%0APickup%20area%3A%20%0APreferred%20day%2Ftime%3A%20">Email us</a>
+
+<button class="btn btn-outline" type="button" id="copyBooking">Copy booking request</button>
+<p id="copyStatus" role="status" aria-live="polite"></p>
 
 </div>
 </div>
@@ -2828,6 +1226,23 @@ dksubedi7@gmail.com
 <div class="footer-bottom">
 
 <span>
+<nav class="footer-links" aria-label="Services"><strong>Services</strong>
+<a href="/driving-lessons-winnipeg/">Driving lessons in Winnipeg</a>
+<a href="/driving-lesson-packages/">Lesson packages</a>
+<a href="/road-test-preparation/">Road test preparation</a>
+<a href="/road-test-car-rental/">Road test car</a>
+<a href="/mpi-five-hour-training/">MPI five-hour training</a>
+<a href="/beginner-driving-lessons/">Beginner lessons</a>
+<a href="/adult-driving-lessons/">Adult lessons</a>
+<a href="/refresher-driving-lessons/">Refresher lessons</a>
+<a href="/service-areas/">Service areas</a>
+<a href="/about/">About your instructor</a>
+<a href="/reviews/">Reviews</a>
+<a href="/faq/">FAQ</a>
+<a href="/contact/">Contact</a>
+<a href="/privacy-policy/">Privacy policy</a>
+<a href="/booking-terms/">Booking terms</a>
+</nav>
 © <span id="year"></span> Windsor DC Driving School.
 All rights reserved.
 </span>
@@ -2947,353 +1362,6 @@ Contact the school directly to discuss any changes to your appointment.
 
 </dialog>
 
-<script>
-"use strict";
-
-/* ==========================================
-   BUSINESS CONFIGURATION
-========================================== */
-
-const PHONE = "+12042908413";
-
-const $ = id => document.getElementById(id);
-
-const prices = {};
-
-$("year").textContent = new Date().getFullYear();
-
-/* ==========================================
-   OPTIONAL ANALYTICS EVENTS
-
-   These events are ready for Google Tag Manager.
-   No analytics service is installed automatically.
-========================================== */
-
-window.dataLayer = window.dataLayer || [];
-
-function trackEvent(eventName,details={}){
-  window.dataLayer.push({
-    event:eventName,
-    ...details
-  });
-}
-
-/* ==========================================
-   MOBILE MENU
-========================================== */
-
-function toggleMenu(open){
-  $("navigation").classList.toggle("open",open);
-
-  $("menuButton").setAttribute(
-    "aria-expanded",
-    String(open)
-  );
-
-  $("menuButton").setAttribute(
-    "aria-label",
-    open ? "Close navigation" : "Open navigation"
-  );
-}
-
-$("menuButton").addEventListener("click",()=>{
-  toggleMenu(
-    !$("navigation").classList.contains("open")
-  );
-});
-
-document.querySelectorAll(".nav-links a").forEach(link=>{
-  link.addEventListener("click",()=>{
-    toggleMenu(false);
-  });
-});
-
-document.addEventListener("click",event=>{
-  if(!event.target.closest("header")){
-    toggleMenu(false);
-  }
-});
-
-document.addEventListener("keydown",event=>{
-  if(event.key==="Escape"){
-    toggleMenu(false);
-  }
-});
-
-/* ==========================================
-   ACTIVE NAVIGATION
-========================================== */
-
-const navLinks = [
-  ...document.querySelectorAll(".nav-links a")
-];
-
-function updateNavigation(){
-  let current = "home";
-
-  navLinks.forEach(link=>{
-    const section = document.querySelector(link.hash);
-
-    if(
-      section &&
-      section.getBoundingClientRect().top <= 160
-    ){
-      current = section.id;
-    }
-  });
-
-  navLinks.forEach(link=>{
-    const active = link.hash === "#"+current;
-
-    link.classList.toggle("active",active);
-
-    if(active){
-      link.setAttribute("aria-current","location");
-    }else{
-      link.removeAttribute("aria-current");
-    }
-  });
-}
-
-window.addEventListener(
-  "scroll",
-  updateNavigation,
-  {passive:true}
-);
-
-updateNavigation();
-
-/* ==========================================
-   PRICING AND PACKAGE SELECTION
-========================================== */
-
-document.querySelectorAll("[data-plan]").forEach(row=>{
-
-  const name = row.dataset.plan;
-
-  const priceEl = row.querySelector("strong");
-  const price = priceEl
-    ? Number(priceEl.textContent.replace("$",""))
-    : NaN;
-
-  if(!Number.isNaN(price)){
-    prices[name] = price;
-  }
-
-  row.addEventListener("click",()=>{
-
-    trackEvent("select_package",{
-      lesson_type:name,
-      value:price,
-      currency:"CAD"
-    });
-
-  });
-});
-
-let selectedDuration = "90";
-
-const packagePlans = {
-  "90":"5 \u00d7 90-minute lessons",
-  "120":"5 \u00d7 2-hour lessons"
-};
-
-function smsHref(planLabel){
-
-  const lines = [
-    "Hi, I'd like to book driving lessons with Windsor DC.",
-    "Plan: "+(planLabel||"not sure yet"),
-    "Name: ",
-    "Pickup area: ",
-    "Preferred day/time: "
-  ];
-
-  const apple =
-    /iPhone|iPad|iPod/.test(navigator.userAgent) ||
-    (
-      navigator.platform==="MacIntel" &&
-      navigator.maxTouchPoints>1
-    );
-
-  return "sms:"+PHONE+(apple?"&":"?")+
-    "body="+encodeURIComponent(lines.join("\n"));
-}
-
-function refreshSmsLinks(){
-
-  document.querySelectorAll('a[href^="sms:"]').forEach(link=>{
-
-    const plan = link.dataset.plan;
-
-    if(plan && prices[plan]){
-      link.href = smsHref(plan+" \u2014 $"+prices[plan]);
-    }else if(link.id==="packageBooking"){
-      const name = packagePlans[selectedDuration];
-      link.href = smsHref(name+" \u2014 $"+prices[name]);
-    }else if(!link.dataset.keepSms){
-      link.href = smsHref("");
-    }
-
-  });
-
-}
-
-document.querySelectorAll("[data-duration]").forEach(button=>{
-
-  button.addEventListener("click",()=>{
-
-    selectedDuration = button.dataset.duration;
-
-    $("packages90").hidden =
-      selectedDuration !== "90";
-
-    $("packages120").hidden =
-      selectedDuration !== "120";
-
-    document.querySelectorAll("[data-duration]").forEach(item=>{
-
-      const isActive = item===button;
-
-      item.classList.toggle("selected",isActive);
-
-      item.setAttribute(
-        "aria-pressed",
-        String(isActive)
-      );
-
-    });
-
-    refreshSmsLinks();
-
-  });
-
-});
-
-refreshSmsLinks();
-
-document.querySelectorAll("[data-close]").forEach(button=>{
-
-  button.addEventListener("click",()=>{
-
-    button.closest("dialog").close();
-
-  });
-
-});
-
-/* ==========================================
-   PRIVACY AND TERMS
-========================================== */
-
-document.querySelectorAll("[data-legal]").forEach(button=>{
-
-  button.addEventListener("click",()=>{
-
-    const privacy=button.dataset.legal==="privacy";
-
-    $("legalHeading").textContent =
-      privacy?"Privacy policy":"Booking terms";
-
-    $("privacyContent").hidden=!privacy;
-
-    $("termsContent").hidden=privacy;
-
-    $("legalDialog").showModal();
-
-    $("legalDialog").scrollTop=0;
-
-  });
-
-});
-
-/* ==========================================
-   CLOSE MODALS BY CLICKING OUTSIDE
-========================================== */
-
-document.querySelectorAll("dialog").forEach(dialog=>{
-
-  dialog.addEventListener("click",event=>{
-
-    if(event.target!==dialog) return;
-
-    const box=dialog.getBoundingClientRect();
-
-    if(
-      event.clientX<box.left ||
-      event.clientX>box.right ||
-      event.clientY<box.top ||
-      event.clientY>box.bottom
-    ){
-
-      dialog.close();
-
-    }
-
-  });
-
-});
-
-/* ==========================================
-   CONTACT CLICK TRACKING
-========================================== */
-
-document.addEventListener("click",event=>{
-
-  const link=event.target.closest("a");
-
-  if(!link) return;
-
-  const href=link.getAttribute("href")||"";
-
-  if(href.startsWith("tel:")){
-
-    trackEvent("click_phone");
-
-  }else if(href.startsWith("sms:")){
-
-    trackEvent("click_sms");
-
-    trackEvent("booking_app_opened",{
-      method:"sms"
-    });
-
-  }else if(href.startsWith("mailto:")){
-
-    trackEvent("click_email");
-
-  }
-
-});
-
-/* ==========================================
-   TRACK PRICING SECTION VIEWS
-========================================== */
-
-if("IntersectionObserver" in window){
-
-  const priceObserver=new IntersectionObserver(entries=>{
-
-    entries.forEach(entry=>{
-
-      if(entry.isIntersecting){
-
-        trackEvent("view_pricing");
-
-        priceObserver.disconnect();
-
-      }
-
-    });
-
-  },{
-    threshold:0.15
-  });
-
-  priceObserver.observe($("pricing"));
-
-}
-
-</script>
-
+<script src="/assets/js/main.js" defer></script>
 </body>
 </html>
