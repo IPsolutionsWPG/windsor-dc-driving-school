@@ -65,3 +65,9 @@ horizontal scroll at 360–390px. Owner facts added: MPI-certified instructor,
 Nepali/Hindi/English/Urdu, Class 5 only, newcomers welcome, pickup all of
 Winnipeg, open all holidays, cash + e-transfer, MPI 5-hour verification
 package mentioned without a price (call/text for price).
+
+## Security (2026-12-17 hardening)
+- `vercel.json` sets CSP, X-Frame-Options DENY / frame-ancestors none, nosniff, Referrer-Policy, Permissions-Policy (camera/mic/location/payment off), COOP/CORP, HSTS. Meta CSP + referrer are fallbacks if hosted without headers.
+- Inline script/style require CSP `unsafe-inline` until moved to separate files; no other script sources allowed. `connect-src 'none'` — page makes no API/tracker calls; dataLayer stub is local only, no GTM loaded.
+- Only external requests: Google Fonts (fonts.googleapis.com/gstatic.com). Tradeoff: Google sees visitor IP/font request; self-hosting fonts would remove that. MPI/Google Maps are outbound links only (noopener noreferrer).
+- No forms collect data; booking is a prefilled sms: text. Preview noindex stays until .com switch.
