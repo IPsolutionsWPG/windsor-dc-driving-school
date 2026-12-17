@@ -3046,13 +3046,14 @@ document.querySelectorAll("[data-plan]").forEach(row=>{
 
   const name = row.dataset.plan;
 
-  const price = Number(
-    row.querySelector("strong")
-      .textContent
-      .replace("$","")
-  );
+  const priceEl = row.querySelector("strong");
+  const price = priceEl
+    ? Number(priceEl.textContent.replace("$",""))
+    : NaN;
 
-  prices[name] = price;
+  if(!Number.isNaN(price)){
+    prices[name] = price;
+  }
 
   row.addEventListener("click",()=>{
 
